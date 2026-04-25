@@ -1,0 +1,147 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: ["class"],
+  content: [
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx}',
+    './sections/**/*.{js,ts,jsx,tsx}',
+    './providers/**/*.{js,ts,jsx,tsx}',
+    './hooks/**/*.{js,ts,jsx,tsx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        border: "hsl(var(--border))",
+        input: "hsl(var(--input))",
+        ring: "hsl(var(--ring))",
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
+        primary: {
+          DEFAULT: "hsl(var(--primary))",
+          foreground: "hsl(var(--primary-foreground))",
+        },
+        secondary: {
+          DEFAULT: "hsl(var(--secondary))",
+          foreground: "hsl(var(--secondary-foreground))",
+        },
+        destructive: {
+          DEFAULT: "hsl(var(--destructive) / <alpha-value>)",
+          foreground: "hsl(var(--destructive-foreground) / <alpha-value>)",
+        },
+        muted: {
+          DEFAULT: "hsl(var(--muted))",
+          foreground: "hsl(var(--muted-foreground))",
+        },
+        accent: {
+          DEFAULT: "hsl(var(--accent))",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        popover: {
+          DEFAULT: "hsl(var(--popover))",
+          foreground: "hsl(var(--popover-foreground))",
+        },
+        card: {
+          DEFAULT: "hsl(var(--card))",
+          foreground: "hsl(var(--card-foreground))",
+        },
+        // ── Apex Brand Palette ──────────────────────────────
+        "apex-cobalt":       "#1B3A8C",
+        "apex-cobalt-mid":   "#2554CC",
+        "apex-cobalt-light": "#3B6EF0",
+        "apex-cyan":         "#0EA5E9",
+        "apex-cyan-light":   "#E0F2FE",
+        "apex-green":        "#10B981",
+        "apex-green-light":  "#D1FAE5",
+        "apex-navy":         "#0F1F4B",
+        "apex-pearl":        "#F0F5FF",
+        "apex-slate":        "#334155",
+        "apex-muted":        "#64748B",
+        "apex-border":       "#DDE3EE",
+        "apex-white":        "#FFFFFF",
+        cream:               "#FAF6F0",
+        navy:                "#0F1F4B",
+        "accent-blue":       "#1B3A8C",
+        "accent-dark":       "#2554CC",
+        "text-primary":      "#334155",
+        "text-secondary":    "#64748B",
+        "border-grey":       "#DDE3EE",
+        "light-blue":        "#F0F5FF",
+        "light-grey":        "#F8FAFC",
+      },
+      fontFamily: {
+        display: ["Inter", "system-ui", "sans-serif"],
+        sans:    ["Inter", "system-ui", "sans-serif"],
+        outfit:  ["Outfit", "system-ui", "sans-serif"],
+      },
+      borderRadius: {
+        xl:   "calc(var(--radius) + 4px)",
+        lg:   "var(--radius)",
+        md:   "calc(var(--radius) - 2px)",
+        sm:   "calc(var(--radius) - 4px)",
+        xs:   "calc(var(--radius) - 6px)",
+        card: "16px",
+        "2xl": "20px",
+        "3xl": "24px",
+      },
+      boxShadow: {
+        xs:       "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        card:     "0 4px 24px rgba(27, 58, 140, 0.08)",
+        elevated: "0 12px 48px rgba(27, 58, 140, 0.18)",
+        button:   "0 4px 16px rgba(27, 58, 140, 0.35)",
+        cyan:     "0 4px 20px rgba(14, 165, 233, 0.40)",
+        green:    "0 4px 16px rgba(16, 185, 129, 0.35)",
+        glow:     "0 0 40px rgba(27, 58, 140, 0.25)",
+        glass:    "0 8px 32px rgba(27, 58, 140, 0.15), inset 0 1px 0 rgba(255,255,255,0.15)",
+      },
+      backgroundImage: {
+        "cobalt-gradient":  "linear-gradient(135deg, #1B3A8C 0%, #2554CC 100%)",
+        "cyan-gradient":    "linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%)",
+        "green-gradient":   "linear-gradient(135deg, #059669 0%, #10B981 100%)",
+        "hero-gradient":    "linear-gradient(145deg, #EFF6FF 0%, #E0F2FE 55%, #F0FDF4 100%)",
+        "section-gradient": "linear-gradient(180deg, #EFF6FF 0%, #FFFFFF 100%)",
+        "card-gradient":    "linear-gradient(135deg, #FFFFFF 0%, #EFF6FF 100%)",
+        "dark-gradient":    "linear-gradient(135deg, #0A1628 0%, #0F1F4B 60%, #1B3A8C 100%)",
+      },
+      keyframes: {
+        "accordion-down": {
+          from: { height: "0" },
+          to:   { height: "var(--radix-accordion-content-height)" },
+        },
+        "accordion-up": {
+          from: { height: "var(--radix-accordion-content-height)" },
+          to:   { height: "0" },
+        },
+        "caret-blink": {
+          "0%,70%,100%": { opacity: "1" },
+          "20%,50%":     { opacity: "0" },
+        },
+        float: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%":      { transform: "translateY(-8px)" },
+        },
+        shimmer: {
+          "0%":   { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
+        "pulse-soft": {
+          "0%, 100%": { opacity: "1", transform: "scale(1)" },
+          "50%":      { opacity: "0.85", transform: "scale(0.97)" },
+        },
+        "slide-up": {
+          from: { opacity: "0", transform: "translateY(20px)" },
+          to:   { opacity: "1", transform: "translateY(0)" },
+        },
+      },
+      animation: {
+        "accordion-down": "accordion-down 0.2s ease-out",
+        "accordion-up":   "accordion-up 0.2s ease-out",
+        "caret-blink":    "caret-blink 1.25s ease-out infinite",
+        float:            "float 4s ease-in-out infinite",
+        shimmer:          "shimmer 2.5s linear infinite",
+        "pulse-soft":     "pulse-soft 3s ease-in-out infinite",
+        "slide-up":       "slide-up 0.5s ease-out",
+      },
+    },
+  },
+  plugins: [require("tailwindcss-animate")],
+}
