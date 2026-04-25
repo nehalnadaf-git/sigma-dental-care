@@ -247,7 +247,7 @@ export function GallerySection() {
       <div className="relative max-w-[1200px] mx-auto px-4 sm:px-6">
 
         {/* ── Header ── */}
-        <ScrollReveal className="text-center max-w-[600px] mx-auto mb-10 lg:mb-14">
+        <ScrollReveal variant="fade-up" duration={0.55} start="top 90%" className="text-center max-w-[600px] mx-auto mb-10 lg:mb-14">
           <SectionLabel icon={Images} text="Inside Our Clinic" />
           <h2 className="font-display text-[2rem] lg:text-[2.75rem] font-medium text-apex-navy leading-[1.06] tracking-[-0.03em] mt-4">
             A closer look at{" "}
@@ -260,17 +260,17 @@ export function GallerySection() {
         </ScrollReveal>
 
         {/* ── Mobile: vertical accordion ── */}
-        <ScrollReveal delay={0.1} className="lg:hidden">
+        <ScrollReveal variant="fade-up" delay={0.12} duration={0.6} start="top 92%" className="lg:hidden">
           <MobileAccordion images={IMAGES} />
         </ScrollReveal>
 
         {/* ── Desktop: horizontal accordion ── */}
-        <ScrollReveal delay={0.1} className="hidden lg:block">
+        <ScrollReveal variant="scale-up" delay={0.12} duration={0.65} start="top 88%" className="hidden lg:block">
           <AccordionGallery images={IMAGES} />
         </ScrollReveal>
 
         {/* ── Footer strip ── */}
-        <ScrollReveal delay={0.25} className="mt-6 lg:mt-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <ScrollReveal variant="fade-up" delay={0.2} duration={0.45} start="top 96%" className="mt-6 lg:mt-8 flex flex-col sm:flex-row items-center justify-between gap-3">
           <span className="inline-flex items-center gap-2 text-sm text-apex-muted">
             <Camera className="w-4 h-4 text-apex-cobalt flex-shrink-0" />
             {IMAGES.length} real photos from inside Apex Dental Clinic

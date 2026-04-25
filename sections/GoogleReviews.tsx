@@ -351,7 +351,7 @@ export function GoogleReviews() {
       <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6">
 
         {/* ── Header ── */}
-        <ScrollReveal className="text-center mb-12">
+        <ScrollReveal variant="fade-up" duration={0.55} start="top 90%" className="text-center mb-12">
           <SectionLabel icon={Star} text="Google Reviews" />
           <h2 className="font-display text-[2rem] lg:text-[2.7rem] font-medium text-apex-navy leading-[1.06] tracking-[-0.03em] mt-5">
             What our patients{" "}
@@ -379,12 +379,12 @@ export function GoogleReviews() {
         </ScrollReveal>
 
         {/* ── Slider ── */}
-        <ScrollReveal delay={0.1} className="px-5 sm:px-6">
+        <ScrollReveal variant="scale-up" delay={0.12} duration={0.6} start="top 90%" className="px-5 sm:px-6">
           <ReviewSlider />
         </ScrollReveal>
 
         {/* ── Write a Review CTA ── */}
-        <ScrollReveal delay={0.2} className="mt-12 flex justify-center">
+        <ScrollReveal variant="scale-up" delay={0.2} duration={0.45} start="top 95%" className="mt-12 flex justify-center">
           <a
             href={GOOGLE_WRITE_URL}
             target="_blank"

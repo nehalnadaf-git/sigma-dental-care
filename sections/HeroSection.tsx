@@ -19,8 +19,8 @@ function MobileHero() {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         rootRef.current!.querySelectorAll(".m-anim"),
-        { y: 28, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.65, stagger: 0.12, ease: "power3.out", delay: 0.15 }
+        { y: 20, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.5, stagger: 0.09, ease: "power3.out", delay: 0.1 }
       );
     }, rootRef);
     return () => ctx.revert();
@@ -114,23 +114,22 @@ function DesktopHero() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      const tl = gsap.timeline({ delay: 0.12 });
+      const tl = gsap.timeline({ delay: 0.08 });
 
-      // Left column items stagger up
+      // Left column — fast stagger
       tl.fromTo(
         leftRef.current!.querySelectorAll(".d-anim"),
-        { y: 28, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.7, stagger: 0.1, ease: "power3.out" }
+        { y: 22, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.55, stagger: 0.08, ease: "power3.out" }
       );
 
-      // Image card slides in from right
+      // Image card slides in from right simultaneously
       tl.fromTo(
         imgRef.current,
-        { x: 48, opacity: 0 },
-        { x: 0, opacity: 1, duration: 0.9, ease: "power3.out" },
-        "-=0.65"
+        { x: 40, opacity: 0, scale: 0.97 },
+        { x: 0, opacity: 1, scale: 1, duration: 0.75, ease: "power3.out" },
+        "-=0.55"
       );
-
 
     }, rootRef);
     return () => ctx.revert();

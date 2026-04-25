@@ -206,7 +206,7 @@ export function DoctorsSection() {
       <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6">
 
         {/* ── Header ── */}
-        <ScrollReveal className="text-center max-w-[560px] mx-auto mb-12 lg:mb-16">
+        <ScrollReveal variant="fade-up" duration={0.55} start="top 90%" className="text-center max-w-[560px] mx-auto mb-12 lg:mb-16">
           <SectionLabel icon={Users} text="Our Specialists" />
           <h2 className="font-display text-[2rem] lg:text-[2.7rem] font-medium text-apex-navy leading-[1.06] tracking-[-0.03em] mt-4">
             Expert doctors,{" "}
@@ -221,14 +221,22 @@ export function DoctorsSection() {
         {/* ── Cards — equal height via items-stretch ── */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
           {DOCTORS.map((doc, i) => (
-            <ScrollReveal key={doc.name} delay={0.15 + i * 0.13} className="h-full">
+            <ScrollReveal
+              key={doc.name}
+              variant={i === 0 ? "fade-right" : "fade-left"}
+              delay={0.1 + i * 0.1}
+              duration={0.6}
+              distance={36}
+              start="top 92%"
+              className="h-full"
+            >
               <DoctorCard doc={doc} />
             </ScrollReveal>
           ))}
         </div>
 
         {/* ── Location strip ── */}
-        <ScrollReveal delay={0.35} className="mt-10">
+        <ScrollReveal variant="scale-up" delay={0.3} duration={0.5} start="top 95%" className="mt-10">
           <div
             className="rounded-[20px] border border-apex-border/50 bg-white px-6 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
             style={{ boxShadow: "0 4px 20px rgba(27,58,140,0.06)" }}

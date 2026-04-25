@@ -13,6 +13,7 @@ import {
   Clock,
 } from "lucide-react";
 import { SectionLabel } from "@/components/SectionLabel";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -192,8 +193,6 @@ function BeforeAfterSlider({
 export function TestimonialsSection() {
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const sectionRef = useRef<HTMLElement>(null);
-  const headerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
   const current = TESTIMONIALS[activeIndex] ?? TESTIMONIALS[0];
@@ -202,33 +201,20 @@ export function TestimonialsSection() {
   const handlePrev = () => setActiveIndex((i) => (i - 1 + total) % total);
   const handleNext = () => setActiveIndex((i) => (i + 1) % total);
 
-  // GSAP entrance
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      [
-        { el: headerRef.current, delay: 0 },
-        { el: contentRef.current, delay: 0.2 },
-      ].forEach(({ el, delay }) => {
-        gsap.fromTo(el, { opacity: 0, y: 36 }, {
-          opacity: 1, y: 0, duration: 0.75, delay, ease: "power3.out",
-          scrollTrigger: { trigger: sectionRef.current, start: "top 80%", once: true },
-        });
-      });
-    }, sectionRef);
-    return () => ctx.revert();
-  }, []);
-
-  // Animate on swap
+  // Swap animation only (entrance handled by ScrollReveal)
   useEffect(() => {
     if (!contentRef.current) return;
-    gsap.fromTo(contentRef.current, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.38, ease: "power2.out" });
+    gsap.fromTo(
+      contentRef.current,
+      { opacity: 0, y: 10, scale: 0.99 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "power2.out" }
+    );
   }, [activeIndex]);
 
   if (!current) return null;
 
   return (
     <section
-      ref={sectionRef}
       id="testimonials"
       className="py-20 lg:py-28 relative overflow-hidden"
       style={{ background: "linear-gradient(160deg, #EFF6FF 0%, #FFFFFF 45%, #F0F5FF 100%)" }}
@@ -241,7 +227,7 @@ export function TestimonialsSection() {
       <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6">
 
         {/* ── Header ── */}
-        <div ref={headerRef} className="text-center mb-10" style={{ opacity: 0 }}>
+        <ScrollReveal variant="fade-up" duration={0.55} start="top 90%" className="text-center mb-10">
           <div className="flex justify-center mb-4">
             <SectionLabel icon={MessageSquare} text="Patient Transformations" />
           </div>
@@ -250,18 +236,19 @@ export function TestimonialsSection() {
             <span className="text-gradient">real results</span>
           </h2>
           <p className="text-apex-muted text-base lg:text-[17px] leading-relaxed mt-4 max-w-[500px] mx-auto">
-            Discover how our patients' lives changed with personalised dental care — shown through stunning before & after comparisons.
+            Discover how our patients&apos; lives changed with personalised dental care — shown through stunning before &amp; after comparisons.
           </p>
-        </div>
+        </ScrollReveal>
 
 
 
         {/* ── Main Card ── */}
-        <div
-          ref={contentRef}
-          className="bg-white rounded-[28px] border border-apex-border/60 overflow-hidden"
-          style={{ opacity: 0, boxShadow: "0 8px 48px rgba(27,58,140,0.10), 0 2px 12px rgba(0,0,0,0.05)" }}
-        >
+        <ScrollReveal variant="scale-up" delay={0.15} duration={0.65} start="top 90%">
+          <div
+            ref={contentRef}
+            className="bg-white rounded-[28px] border border-apex-border/60 overflow-hidden"
+            style={{ boxShadow: "0 8px 48px rgba(27,58,140,0.10), 0 2px 12px rgba(0,0,0,0.05)" }}
+          >
           <div className="grid grid-cols-1 lg:grid-cols-[44%_56%]">
 
             {/* ── LEFT: Details Panel ── */}
@@ -365,7 +352,8 @@ export function TestimonialsSection() {
             </div>
 
           </div>
-        </div>
+          </div>
+        </ScrollReveal>
 
       </div>
     </section>

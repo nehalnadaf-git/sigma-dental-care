@@ -133,7 +133,7 @@ export function AppointmentCTA() {
 
         {/* Header */}
         <div className="text-center max-w-[600px] mx-auto mb-14">
-          <ScrollReveal>
+          <ScrollReveal variant="fade-up" duration={0.55} start="top 90%">
             <SectionLabel icon={Calendar} text="Book Appointment" />
             <h2 className="font-display text-[2rem] lg:text-[2.7rem] font-medium text-apex-navy leading-[1.08] tracking-[-0.03em] mt-5">
               Your confident smile{" "}
@@ -149,7 +149,7 @@ export function AppointmentCTA() {
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-10">
 
           {/* ── Form ── */}
-          <ScrollReveal className="lg:w-[56%]">
+          <ScrollReveal variant="fade-right" distance={36} duration={0.65} start="top 88%" className="lg:w-[56%]">
             <div className="bg-white rounded-[24px] border border-apex-border shadow-card p-7 sm:p-8 relative overflow-hidden">
               {/* 3-color accent top */}
               <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-apex-cobalt via-apex-cyan to-apex-green rounded-t-[24px]" />
@@ -227,7 +227,7 @@ export function AppointmentCTA() {
           </ScrollReveal>
 
           {/* ── Contact Info ── */}
-          <ScrollReveal delay={0.18} className="lg:w-[44%]">
+          <ScrollReveal variant="fade-left" distance={36} delay={0.12} duration={0.65} start="top 88%" className="lg:w-[44%]">
             <div className="space-y-4 h-full flex flex-col">
               {contactItems.map((item) => {
                 const Icon = item.icon;
