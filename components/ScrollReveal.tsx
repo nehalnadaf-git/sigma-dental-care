@@ -5,37 +5,24 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import type { RevealVariant } from "@/hooks/useScrollReveal";
 
-if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger);
-}
-
 interface ScrollRevealProps {
   children?: React.ReactNode;
   className?: string;
   style?: CSSProperties;
 
-  /** Animation variant */
   variant?: RevealVariant;
-  /** Per-element delay in seconds */
   delay?: number;
-  /** Duration in seconds */
   duration?: number;
-  /** Translate distance in px */
   distance?: number;
-  /** GSAP ease string */
   ease?: string;
 
-  /** If set, stagger direct children instead of the wrapper */
   staggerChildren?: boolean;
-  /** Per-child stagger in seconds */
   stagger?: number;
 
-  /** ScrollTrigger start */
   start?: string;
-  /** Whether to only trigger once */
   once?: boolean;
 
-  // Legacy aliases (backward compat)
+  // Legacy aliases
   direction?: "up" | "down" | "left" | "right";
   y?: number;
   x?: number;
@@ -61,51 +48,42 @@ export function ScrollReveal({
   stagger = 0.08,
   start = "top 90%",
   once = true,
-  // legacy
   direction,
   y,
   x,
 }: ScrollRevealProps) {
   const ref = useRef<HTMLDivElement>(null);
 
-  // Resolve variant (legacy direction support)
   const resolvedVariant: RevealVariant =
-    variant ??
-    (direction ? directionToVariant[direction] ?? "fade-up" : "fade-up");
+    variant ?? (direction ? directionToVariant[direction] ?? "fade-up" : "fade-up");
 
-  // Resolve distance (legacy y/x support)
   const resolvedDistance = y ?? x ?? distance;
 
   useEffect(() => {
+    gsap.registerPlugin(ScrollTrigger);
+
     const el = ref.current;
     if (!el) return;
 
-    // Respect prefers-reduced-motion
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) {
-      gsap.set(el, { opacity: 1, clearProps: "all" });
+    // Respect prefers-reduced-motion — make visible immediately
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      gsap.set(el, { opacity: 1, x: 0, y: 0, scale: 1, clipPath: "none" });
       return;
     }
 
-    const targets = staggerChildren
-      ? Array.from(el.children) as HTMLElement[]
-      : [el];
+    if (resolvedVariant === "none") {
+      gsap.set(el, { opacity: 1 });
+      return;
+    }
 
-    if (targets.length === 0) return;
-
+    // Build from/to vars
     const fromVars: gsap.TweenVars = { opacity: 0 };
     const toVars: gsap.TweenVars = {
       opacity: 1,
       duration,
       delay,
       ease,
-      stagger: staggerChildren ? stagger : 0,
-      clearProps: "opacity,transform,clip-path",
-      scrollTrigger: {
-        trigger: el,
-        start,
-        once,
-      },
+      scrollTrigger: { trigger: el, start, once },
     };
 
     switch (resolvedVariant) {
@@ -137,21 +115,41 @@ export function ScrollReveal({
         toVars.clipPath = "inset(0% 0% 0% 0%)";
         toVars.y = 0;
         break;
-      case "none":
-        // Instant show
-        gsap.set(targets, { opacity: 1 });
-        return;
     }
 
-    const tween = gsap.fromTo(targets, fromVars, toVars);
+    let tween: gsap.core.Tween;
+
+    if (staggerChildren) {
+      // Wrapper must be visible — children animate individually
+      gsap.set(el, { opacity: 1 });
+      const kids = Array.from(el.children) as HTMLElement[];
+      if (kids.length === 0) return;
+      // Set all children to initial invisible state
+      gsap.set(kids, fromVars);
+      tween = gsap.to(kids, { ...toVars, stagger });
+    } else {
+      // Animate the wrapper itself
+      tween = gsap.fromTo(el, fromVars, toVars);
+    }
 
     return () => {
-      tween.kill();
+      tween?.kill();
     };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [resolvedVariant, delay, duration, resolvedDistance, ease, staggerChildren, stagger, start, once]);
 
   return (
-    <div ref={ref} className={className} style={{ opacity: 0, ...style }}>
+    <div
+      ref={ref}
+      className={className}
+      style={{
+        // Initial hidden state for non-stagger case
+        // For staggerChildren, we override this in useEffect via gsap.set(el, { opacity: 1 })
+        opacity: 0,
+        willChange: "opacity, transform",
+        ...style,
+      }}
+    >
       {children}
     </div>
   );

@@ -5,51 +5,45 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 
-gsap.registerPlugin(ScrollTrigger);
-
 export function LenisProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
-    // Detect true mobile — Lenis smooth scroll can feel wrong on some touch devices
-    const isMobileTouchDevice =
-      typeof window !== "undefined" &&
+    // Register here — inside useEffect so it only runs client-side
+    gsap.registerPlugin(ScrollTrigger);
+
+    const isTouchDevice =
       window.matchMedia("(pointer: coarse)").matches &&
       window.innerWidth < 768;
 
-    // On mobile touch, skip Lenis (browser native is smoother)
-    // but still wire GSAP ScrollTrigger to native scroll
-    if (isMobileTouchDevice) {
+    if (isTouchDevice) {
+      // Mobile: use native scroll, just keep ScrollTrigger updated
       ScrollTrigger.defaults({ start: "top 92%" });
-      window.addEventListener("scroll", ScrollTrigger.update, { passive: true });
-      return () => {
-        window.removeEventListener("scroll", ScrollTrigger.update);
-      };
+      const onScroll = () => ScrollTrigger.update();
+      window.addEventListener("scroll", onScroll, { passive: true });
+      return () => window.removeEventListener("scroll", onScroll);
     }
 
-    // Desktop + tablet: Lenis smooth scroll
+    // Desktop/tablet: Lenis smooth scroll synced with GSAP
     const lenis = new Lenis({
-      lerp: 0.1,          // slightly snappier than before (was 0.08)
-      autoRaf: false,     // we drive RAF ourselves for GSAP sync
-      syncTouch: false,   // native on touch
+      lerp: 0.12,
+      autoRaf: false, // we drive the RAF manually via GSAP ticker
+      syncTouch: false,
     });
 
+    // Wire Lenis scroll events → ScrollTrigger
     lenis.on("scroll", ScrollTrigger.update);
 
-    const raf = (time: number) => {
-      lenis.raf(time);
-      ScrollTrigger.update();
+    // Drive Lenis via GSAP ticker
+    // GSAP ticker gives time in SECONDS → Lenis expects MILLISECONDS
+    const rafCallback = (time: number) => {
+      lenis.raf(time * 1000);
     };
 
-    gsap.ticker.add(raf);
+    gsap.ticker.add(rafCallback);
     gsap.ticker.lagSmoothing(0);
-
-    // Mobile-friendly ScrollTrigger defaults
-    ScrollTrigger.defaults({
-      start: "top 90%",
-    });
 
     return () => {
       lenis.destroy();
-      gsap.ticker.remove(raf);
+      gsap.ticker.remove(rafCallback);
     };
   }, []);
 
