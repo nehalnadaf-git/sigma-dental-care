@@ -46,7 +46,7 @@ export function ScrollReveal({
   ease = "power3.out",
   staggerChildren = false,
   stagger = 0.08,
-  start = "top 90%",
+  start,
   once = true,
   direction,
   y,
@@ -76,42 +76,62 @@ export function ScrollReveal({
       return;
     }
 
+    // Mobile-first: detect touch/mobile devices
+    const isMobile =
+      window.matchMedia("(pointer: coarse)").matches &&
+      window.innerWidth < 1024;
+
+    // Mobile optimisations:
+    // – Fire as soon as the element's top edge enters the viewport bottom
+    // – No delay (stacked delays feel sluggish on mobile)
+    // – Slightly shorter distance & duration for snappier feel
+    const resolvedStart = start ?? (isMobile ? "top 100%" : "top 88%");
+    const resolvedDelay = isMobile ? 0 : delay;
+    const resolvedDuration = isMobile ? Math.min(duration, 0.45) : duration;
+    const resolvedDist = isMobile ? Math.round(resolvedDistance * 0.6) : resolvedDistance;
+    const resolvedStagger = isMobile ? Math.min(stagger, 0.05) : stagger;
+
     // Build from/to vars
     const fromVars: gsap.TweenVars = { opacity: 0 };
     const toVars: gsap.TweenVars = {
       opacity: 1,
-      duration,
-      delay,
+      duration: resolvedDuration,
+      delay: resolvedDelay,
       ease,
-      scrollTrigger: { trigger: el, start, once },
+      scrollTrigger: {
+        trigger: el,
+        start: resolvedStart,
+        once,
+        invalidateOnRefresh: true,
+      },
     };
 
     switch (resolvedVariant) {
       case "fade-up":
-        fromVars.y = resolvedDistance;
+        fromVars.y = resolvedDist;
         toVars.y = 0;
         break;
       case "fade-down":
-        fromVars.y = -resolvedDistance;
+        fromVars.y = -resolvedDist;
         toVars.y = 0;
         break;
       case "fade-left":
-        fromVars.x = resolvedDistance;
+        fromVars.x = resolvedDist;
         toVars.x = 0;
         break;
       case "fade-right":
-        fromVars.x = -resolvedDistance;
+        fromVars.x = -resolvedDist;
         toVars.x = 0;
         break;
       case "scale-up":
-        fromVars.scale = 0.93;
-        fromVars.y = resolvedDistance * 0.5;
+        fromVars.scale = isMobile ? 0.96 : 0.93;
+        fromVars.y = resolvedDist * 0.5;
         toVars.scale = 1;
         toVars.y = 0;
         break;
       case "clip-up":
         fromVars.clipPath = "inset(100% 0% 0% 0%)";
-        fromVars.y = resolvedDistance * 0.4;
+        fromVars.y = resolvedDist * 0.4;
         toVars.clipPath = "inset(0% 0% 0% 0%)";
         toVars.y = 0;
         break;
@@ -126,7 +146,7 @@ export function ScrollReveal({
       if (kids.length === 0) return;
       // Set all children to initial invisible state
       gsap.set(kids, fromVars);
-      tween = gsap.to(kids, { ...toVars, stagger });
+      tween = gsap.to(kids, { ...toVars, stagger: resolvedStagger });
     } else {
       // Animate the wrapper itself
       tween = gsap.fromTo(el, fromVars, toVars);

@@ -46,7 +46,7 @@ export function FAQSection() {
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-20">
 
           {/* Left — sticky label */}
-          <ScrollReveal variant="fade-right" distance={32} duration={0.6} start="top 88%" className="lg:w-[34%] lg:sticky lg:top-[90px] lg:self-start">
+          <ScrollReveal variant="fade-right" distance={32} duration={0.6} start="top 92%" className="lg:w-[34%] lg:sticky lg:top-[90px] lg:self-start">
             <SectionLabel icon={HelpCircle} text="FAQ" />
             <h2 className="font-display text-[2rem] lg:text-[2.5rem] font-medium text-apex-navy leading-[1.08] tracking-[-0.03em] mt-5 mb-4">
               Your questions,{" "}
@@ -69,7 +69,7 @@ export function FAQSection() {
 
           {/* Right — Accordion */}
           <div className="lg:w-[66%]">
-            <ScrollReveal variant="fade-up" delay={0.12} duration={0.6} start="top 88%" staggerChildren stagger={0.06}>
+            <ScrollReveal variant="fade-up" delay={0.08} duration={0.55} start="top 92%" staggerChildren stagger={0.05}>
               <Accordion type="single" collapsible className="space-y-3">
                 {faqs.map((faq, i) => (
                   <AccordionItem

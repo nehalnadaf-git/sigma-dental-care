@@ -196,7 +196,7 @@ export function ServicesSection() {
 
         {/* ── Header ── */}
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12">
-          <ScrollReveal variant="fade-right" distance={32} duration={0.6} start="top 88%" className="lg:max-w-[600px]">
+          <ScrollReveal variant="fade-right" distance={32} duration={0.6} start="top 92%" className="lg:max-w-[600px]">
             <SectionLabel icon={Stethoscope} text="Our Services" />
             <h2 className="font-display text-[2rem] lg:text-[2.7rem] font-medium text-apex-navy leading-[1.08] tracking-[-0.03em] mt-5">
               Complete care —{" "}
@@ -211,7 +211,7 @@ export function ServicesSection() {
           </ScrollReveal>
 
           {/* Count bubble */}
-          <ScrollReveal variant="scale-up" delay={0.12} duration={0.5} start="top 88%" className="flex-shrink-0">
+          <ScrollReveal variant="scale-up" delay={0.08} duration={0.5} start="top 92%" className="flex-shrink-0">
             <div className="bg-white rounded-2xl border border-apex-border shadow-card px-6 py-5 text-center min-w-[150px]">
               <div ref={ref} className="number-display text-[42px] text-gradient">
                 {display}
@@ -225,7 +225,7 @@ export function ServicesSection() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* First 6 — always visible */}
           {services.slice(0, 6).map((svc, i) => (
-            <ScrollReveal key={svc.title} variant="scale-up" delay={0.05 + i * 0.05} duration={0.55} start="top 92%">
+            <ScrollReveal key={svc.title} variant="scale-up" delay={0.04 + i * 0.04} duration={0.5} start="top 95%">
               <ServiceCard svc={svc} />
             </ScrollReveal>
           ))}
