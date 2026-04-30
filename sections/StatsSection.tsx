@@ -11,34 +11,34 @@ const PILLARS = [
   {
     icon: Stethoscope,
     label: "Comprehensive Services",
-    gradient: "linear-gradient(135deg,#1B3A8C,#2554CC)",
-    glow: "rgba(27,58,140,0.20)",
-    bg: "#EEF2FF",
-    color: "#1B3A8C",
+    gradient: "linear-gradient(135deg,#8B6520,#C9A84C)",
+    glow: "rgba(160,120,40,0.22)",
+    bg: "#FBF3DC",
+    color: "#8B6520",
   },
   {
     icon: Users,
     label: "Expert Team",
-    gradient: "linear-gradient(135deg,#0EA5E9,#0284C7)",
-    glow: "rgba(14,165,233,0.20)",
-    bg: "#E0F2FE",
-    color: "#0EA5E9",
+    gradient: "linear-gradient(135deg,#C9A84C,#D4AF37)",
+    glow: "rgba(201,168,76,0.22)",
+    bg: "#FBF3DC",
+    color: "#A07828",
   },
   {
     icon: Building2,
     label: "State-of-the-Art Facility",
-    gradient: "linear-gradient(135deg,#059669,#10B981)",
-    glow: "rgba(16,185,129,0.20)",
-    bg: "#ECFDF5",
-    color: "#10B981",
+    gradient: "linear-gradient(135deg,#8B6520,#B8960B)",
+    glow: "rgba(184,150,11,0.22)",
+    bg: "#FEF9E7",
+    color: "#B8960B",
   },
   {
     icon: ClipboardList,
     label: "Customized Treatment Plans",
-    gradient: "linear-gradient(135deg,#F59E0B,#F97316)",
-    glow: "rgba(245,158,11,0.20)",
-    bg: "#FFFBEB",
-    color: "#D97706",
+    gradient: "linear-gradient(135deg,#C9A84C,#E8C97E)",
+    glow: "rgba(201,168,76,0.22)",
+    bg: "#FAF7F0",
+    color: "#A07828",
   },
 ];
 
@@ -49,8 +49,8 @@ export function StatsSection() {
       className="py-20 lg:py-28 relative overflow-hidden"
       style={{
         background:
-          "radial-gradient(ellipse 80% 55% at 100% 0%,#EFF6FF 0%,transparent 55%)," +
-          "radial-gradient(ellipse 60% 45% at 0% 100%,#F0FDF4 0%,transparent 50%)," +
+          "radial-gradient(ellipse 80% 55% at 100% 0%,#FAF7F0 0%,transparent 55%)," +
+          "radial-gradient(ellipse 60% 45% at 0% 100%,#FEF9E7 0%,transparent 50%)," +
           "#FFFFFF",
       }}
     >
@@ -77,8 +77,8 @@ export function StatsSection() {
           className="font-display text-[2rem] sm:text-[2.6rem] lg:text-[3.1rem] font-medium text-apex-navy leading-[1.04] tracking-[-0.034em] mt-4"
         >
           <h2 style={{ margin: 0 }}>
-            Apex Dental Clinic &amp;{" "}
-            <span className="text-gradient">Implant Center</span>
+            Sigma Dental Care{" "}
+            <span className="text-gradient">by Dr. Naumaan</span>
           </h2>
         </ScrollReveal>
 
@@ -87,10 +87,10 @@ export function StatsSection() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-apex-cobalt/15 bg-apex-pearl/60">
             <span
               className="w-1.5 h-1.5 rounded-full flex-shrink-0"
-              style={{ background: "linear-gradient(135deg,#1B3A8C,#2554CC)" }}
+              style={{ background: "linear-gradient(135deg,#8B6520,#C9A84C)" }}
             />
             <span className="text-[11px] font-normal tracking-[0.14em] uppercase text-apex-cobalt">
-              Sulla Road, Keshwapur, Hubli
+              Gokul Road, Hubli
             </span>
           </div>
         </ScrollReveal>
@@ -112,10 +112,11 @@ export function StatsSection() {
           start="top 92%"
           className="text-[15.5px] sm:text-[16.5px] text-apex-muted leading-[1.8] mt-6 max-w-[620px]"
         >
-          A premier dental facility offering a comprehensive range of services —
-          from general dentistry to advanced dental implants — dedicated to
-          providing exceptional care and personalised treatment plans so that
-          every patient receives the highest standard of dental services.
+          A dedicated dental clinic at Gokul Road, Hubli — offering a comprehensive
+          range of services from preventive dentistry to advanced treatments.
+          Dr. Naumaan Mujawar and his team are committed to delivering exceptional
+          care and personalised treatment so every patient achieves a healthy,
+          confident smile.
         </ScrollReveal>
 
         {/* Four pillars */}
@@ -133,7 +134,7 @@ export function StatsSection() {
             return (
               <div
                 key={p.label}
-                className="group flex flex-col sm:flex-row items-center justify-center sm:justify-start gap-2.5 sm:gap-3 px-3 sm:px-5 py-3.5 sm:py-2.5 rounded-[20px] sm:rounded-full border border-white/60 bg-white/20 backdrop-blur-xl shadow-[0_8px_32px_rgba(27,58,140,0.08)] hover:bg-white/40 hover:border-white hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(27,58,140,0.12)] transition-all duration-300"
+                className="group flex flex-col sm:flex-row items-center justify-center sm:justify-start gap-2.5 sm:gap-3 px-3 sm:px-5 py-3.5 sm:py-2.5 rounded-[20px] sm:rounded-full border border-white/60 bg-white/20 backdrop-blur-xl shadow-[0_8px_32px_rgba(160,120,40,0.08)] hover:bg-white/40 hover:border-white hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(160,120,40,0.14)] transition-all duration-300"
               >
                 <div
                   className="w-9 h-9 sm:w-7 sm:h-7 rounded-full flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300"
@@ -154,10 +155,10 @@ export function StatsSection() {
           <a
             href="#appointment"
             id="about-book-btn"
-            className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full text-white text-[14px] font-normal transition-all duration-200 hover:scale-[1.04] hover:shadow-[0_8px_30px_rgba(27,58,140,0.44)] group"
+            className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full text-white text-[14px] font-normal transition-all duration-200 hover:scale-[1.04] hover:shadow-[0_8px_30px_rgba(160,120,40,0.44)] group"
             style={{
-              background: "linear-gradient(135deg,#1B3A8C 0%,#2554CC 100%)",
-              boxShadow: "0 4px 22px rgba(27,58,140,0.36)",
+              background: "linear-gradient(135deg,#8B6520 0%,#C9A84C 100%)",
+              boxShadow: "0 4px 22px rgba(160,120,40,0.36)",
             }}
           >
             Book Consultation

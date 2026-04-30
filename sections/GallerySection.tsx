@@ -14,29 +14,34 @@ interface GalleryImage {
 
 const IMAGES: GalleryImage[] = [
   {
-    src: "/images/clinic/treatment-room-new.webp",
-    alt: "Apex Dental Clinic main treatment room",
-    caption: "Main Treatment Room",
+    src: "/images/clinic/1.webp",
+    alt: "Sigma Dental Care Hubli",
+    caption: "Sigma Dental Care Hubli",
   },
   {
-    src: "/images/clinic/treatment-room-2-new.webp",
-    alt: "Modern dental treatment suite",
-    caption: "Treatment Suite 2",
+    src: "/images/clinic/2.webp",
+    alt: "Sigma Dental Care Hubli",
+    caption: "Sigma Dental Care Hubli",
   },
   {
-    src: "/images/clinic/treatment-room-3.webp",
-    alt: "Fully equipped dental treatment room",
-    caption: "Treatment Suite 3",
+    src: "/images/clinic/6.webp",
+    alt: "Sigma Dental Care Hubli",
+    caption: "Sigma Dental Care Hubli",
   },
   {
-    src: "/images/clinic/2021-12-03.webp",
-    alt: "Apex Dental Clinic entrance and reception area",
-    caption: "Clinic Entrance & Reception",
+    src: "/images/clinic/3.webp",
+    alt: "Sigma Dental Care Hubli",
+    caption: "Sigma Dental Care Hubli",
   },
   {
-    src: "/images/clinic/2021-12-03 (1).webp",
-    alt: "Doctor credentials and professional certificates",
-    caption: "Certifications & Awards",
+    src: "/images/clinic/4.webp",
+    alt: "Sigma Dental Care Hubli",
+    caption: "Sigma Dental Care Hubli",
+  },
+  {
+    src: "/images/clinic/5.webp",
+    alt: "Sigma Dental Care Hubli",
+    caption: "Sigma Dental Care Hubli",
   },
 ];
 
@@ -121,18 +126,7 @@ function MobileAccordion({ images }: { images: GalleryImage[] }) {
               </p>
             </div>
 
-            {/* Collapsed horizontal label */}
-            <div
-              className="absolute inset-0 flex items-center justify-start px-4"
-              style={{
-                opacity: !isActive ? 0.85 : 0,
-                transition: "opacity 0.3s ease",
-              }}
-            >
-              <span className="text-white/80 text-[10px] uppercase tracking-[0.15em] font-normal whitespace-nowrap">
-                {img.caption}
-              </span>
-            </div>
+
           </div>
         );
       })}
@@ -204,30 +198,9 @@ function AccordionGallery({ images }: { images: GalleryImage[] }) {
               <p className="text-white text-base font-medium leading-tight drop-shadow-lg whitespace-nowrap overflow-hidden text-ellipsis">
                 {img.caption}
               </p>
-              <p className="text-white/60 text-[12px] mt-0.5 whitespace-nowrap">
-                Apex Dental Clinic · Hubli
-              </p>
             </div>
 
-            {/* Vertical label when collapsed */}
-            <div
-              className="absolute inset-0 flex items-end justify-center pb-5"
-              style={{
-                opacity: hasActive && !isActive ? 0.8 : 0,
-                transition: "opacity 0.3s ease",
-              }}
-            >
-              <span
-                className="text-white/70 text-[10px] uppercase tracking-[0.16em] font-normal"
-                style={{
-                  writingMode: "vertical-rl",
-                  transform: "rotate(180deg)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                {img.caption}
-              </span>
-            </div>
+
           </div>
         );
       })}
@@ -251,7 +224,7 @@ export function GallerySection() {
           <SectionLabel icon={Images} text="Inside Our Clinic" />
           <h2 className="font-display text-[2rem] lg:text-[2.75rem] font-medium text-apex-navy leading-[1.06] tracking-[-0.03em] mt-4">
             A closer look at{" "}
-            <span className="text-gradient">Apex Dental</span>
+            <span className="text-gradient">Sigma Dental</span>
           </h2>
           <p className="text-[15px] sm:text-base text-apex-muted leading-relaxed mt-4 max-w-[460px] mx-auto">
             Step inside our state-of-the-art treatment rooms, welcoming reception, and see
@@ -273,11 +246,11 @@ export function GallerySection() {
         <ScrollReveal variant="fade-up" delay={0.2} duration={0.45} start="top 96%" className="mt-6 lg:mt-8 flex flex-col sm:flex-row items-center justify-between gap-3">
           <span className="inline-flex items-center gap-2 text-sm text-apex-muted">
             <Camera className="w-4 h-4 text-apex-cobalt flex-shrink-0" />
-            {IMAGES.length} real photos from inside Apex Dental Clinic
+            {IMAGES.length} real photos from inside Sigma Dental Care
           </span>
           <span className="inline-flex items-center gap-2 text-[11px] font-normal text-apex-cobalt bg-apex-pearl px-4 py-2 rounded-full border border-apex-border">
             <MapPin className="w-3.5 h-3.5 flex-shrink-0" />
-            Keshwapur, Sulla Road, Hubli
+            Gokul Road, Hubli
           </span>
         </ScrollReveal>
       </div>

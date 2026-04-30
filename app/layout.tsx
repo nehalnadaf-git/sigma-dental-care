@@ -25,42 +25,42 @@ const pinyonScript = Pinyon_Script({
 });
 
 export const metadata: Metadata = {
-  title: "Apex Dental Clinic & Implant Center | Keshwapur, Hubli",
+  title: "Sigma Dental Care by Dr. Naumaan | Gokul Road, Hubli",
   description:
-    "Apex Dental Clinic & Implant Center in Keshwapur, Hubli offers premium dental care including implants, laser dentistry, RCT, orthodontics, facial trauma, and oral surgery. Expert care by Dr. Mohammed Shafi Lohar & Dr. Mohammed Zaki Lohar.",
+    "Sigma Dental Care by Dr. Naumaan in Gokul Road, Hubli offers high-quality dental services including RCT, dental implants, orthodontics, oral surgery, teeth whitening, veneers & more. Rated 4.9 stars.",
   keywords:
-    "dental clinic hubli, dental implants hubli, apex dental clinic, keshwapur dentist, oral surgeon hubli, laser dentistry, RCT hubli, braces hubli",
+    "sigma dental care hubli, dr naumaan dentist hubli, dental clinic gokul road hubli, RCT hubli, dental implants hubli, teeth whitening hubli, dental braces hubli, oral surgery hubli",
   icons: {
     icon: [
-      { url: "/favicon.ico", rel: "shortcut icon" },
-      { url: "/favicon-96x96.png", type: "image/png", sizes: "96x96" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon/favicon.ico", rel: "shortcut icon" },
+      { url: "/favicon/favicon-96x96.png", type: "image/png", sizes: "96x96" },
+      { url: "/favicon/favicon.svg", type: "image/svg+xml" },
     ],
     apple: [
-      { url: "/apple-touch-icon.png", sizes: "180x180" },
+      { url: "/favicon/apple-touch-icon.png", sizes: "180x180" },
     ],
   },
   openGraph: {
-    title: "Apex Dental Clinic & Implant Center — Keshwapur, Hubli",
+    title: "Sigma Dental Care by Dr. Naumaan — Gokul Road, Hubli",
     description:
-      "Premier dental care in Hubli. Specialising in implants, laser dentistry, orthodontics & oral surgery. Accepting new patients.",
+      "Premium dental care in Hubli. Specialising in RCT, implants, orthodontics, oral surgery & cosmetic dentistry. Accepting new patients.",
     type: "website",
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Apex Dental Clinic & Implant Center — Hubli",
+    title: "Sigma Dental Care by Dr. Naumaan — Hubli",
     description:
-      "Advanced dental care in Keshwapur, Hubli. Implants, Laser Dentistry, Braces & more.",
+      "Advanced dental care in Gokul Road, Hubli. RCT, Implants, Braces, Teeth Whitening & more.",
   },
   alternates: {
     canonical: "/",
   },
-  manifest: "/site.webmanifest",
+  manifest: "/favicon/site.webmanifest",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1B3A8C",
+  themeColor: "#0D0D0D",
   width: "device-width",
   initialScale: 1,
 };
@@ -71,16 +71,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${outfit.variable} ${pinyonScript.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${outfit.variable} ${pinyonScript.variable}`}>
       <head>
-        <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="shortcut icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+        <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-        <meta name="apple-mobile-web-app-title" content="Apex Dental" />
-        <link rel="manifest" href="/site.webmanifest" />
+        <meta name="apple-mobile-web-app-title" content="Sigma Dental" />
+        <link rel="manifest" href="/favicon/site.webmanifest" />
       </head>
       <body>
         <LenisProvider>{children}</LenisProvider>

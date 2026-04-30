@@ -44,32 +44,36 @@ module.exports = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        // ── Apex Brand Palette ──────────────────────────────
-        "apex-cobalt":       "#1B3A8C",
-        "apex-cobalt-mid":   "#2554CC",
-        "apex-cobalt-light": "#3B6EF0",
-        "apex-cyan":         "#0EA5E9",
-        "apex-cyan-light":   "#E0F2FE",
-        "apex-green":        "#10B981",
-        "apex-green-light":  "#D1FAE5",
-        "apex-navy":         "#0F1F4B",
-        "apex-pearl":        "#F0F5FF",
-        "apex-slate":        "#334155",
-        "apex-muted":        "#64748B",
-        "apex-border":       "#DDE3EE",
+        // ── Sigma Dental Brand Palette — Black & Gold ───────
+        // Primary gold tones (replace apex-cobalt family)
+        "apex-cobalt":       "#A07828",   // rich antique gold — CTAs, primary accent
+        "apex-cobalt-mid":   "#C9A84C",   // bright warm gold — hover states
+        "apex-cobalt-light": "#E8C97E",   // pale champagne — light accents
+        // Secondary accent (replace cyan)
+        "apex-cyan":         "#D4AF37",   // classic gold — badges, highlights
+        "apex-cyan-light":   "#FBF3DC",   // very pale gold — tinted backgrounds
+        // Tertiary accent (replace green)
+        "apex-green":        "#B8960B",   // deep antique gold — success states
+        "apex-green-light":  "#FEF9E7",   // pale warm white
+        // Dark tones (obsidian)
+        "apex-navy":         "#0D0D0D",   // near-black obsidian — headlines
+        "apex-pearl":        "#FAF7F0",   // warm cream — section backgrounds
+        "apex-slate":        "#2C2820",   // dark warm charcoal — body text
+        "apex-muted":        "#7A6F62",   // warm taupe — secondary text
+        "apex-border":       "#E8DFC8",   // warm gold-tinted border
         "apex-white":        "#FFFFFF",
-        cream:               "#FAF6F0",
-        navy:                "#0F1F4B",
-        "accent-blue":       "#1B3A8C",
-        "accent-dark":       "#2554CC",
-        "text-primary":      "#334155",
-        "text-secondary":    "#64748B",
-        "border-grey":       "#DDE3EE",
-        "light-blue":        "#F0F5FF",
-        "light-grey":        "#F8FAFC",
+        cream:               "#FAF7F0",
+        navy:                "#0D0D0D",
+        "accent-blue":       "#A07828",
+        "accent-dark":       "#C9A84C",
+        "text-primary":      "#2C2820",
+        "text-secondary":    "#7A6F62",
+        "border-grey":       "#E8DFC8",
+        "light-blue":        "#FAF7F0",
+        "light-grey":        "#F8F5EF",
       },
       fontFamily: {
-        display: ["Inter", "system-ui", "sans-serif"],
+        display: ["Outfit", "Inter", "system-ui", "sans-serif"],
         sans:    ["Inter", "system-ui", "sans-serif"],
         outfit:  ["Outfit", "system-ui", "sans-serif"],
       },
@@ -84,23 +88,23 @@ module.exports = {
         "3xl": "24px",
       },
       boxShadow: {
-        xs:       "0 1px 2px 0 rgb(0 0 0 / 0.05)",
-        card:     "0 4px 24px rgba(27, 58, 140, 0.08)",
-        elevated: "0 12px 48px rgba(27, 58, 140, 0.18)",
-        button:   "0 4px 16px rgba(27, 58, 140, 0.35)",
-        cyan:     "0 4px 20px rgba(14, 165, 233, 0.40)",
-        green:    "0 4px 16px rgba(16, 185, 129, 0.35)",
-        glow:     "0 0 40px rgba(27, 58, 140, 0.25)",
-        glass:    "0 8px 32px rgba(27, 58, 140, 0.15), inset 0 1px 0 rgba(255,255,255,0.15)",
+        xs:       "0 1px 2px 0 rgb(0 0 0 / 0.06)",
+        card:     "0 4px 24px rgba(160,120,40,0.10)",
+        elevated: "0 12px 48px rgba(160,120,40,0.22)",
+        button:   "0 4px 20px rgba(160,120,40,0.42)",
+        cyan:     "0 4px 20px rgba(201,168,76,0.45)",
+        green:    "0 4px 16px rgba(184,150,11,0.38)",
+        glow:     "0 0 48px rgba(201,168,76,0.30)",
+        glass:    "0 8px 32px rgba(160,120,40,0.18), inset 0 1px 0 rgba(255,255,255,0.20)",
       },
       backgroundImage: {
-        "cobalt-gradient":  "linear-gradient(135deg, #1B3A8C 0%, #2554CC 100%)",
-        "cyan-gradient":    "linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%)",
-        "green-gradient":   "linear-gradient(135deg, #059669 0%, #10B981 100%)",
-        "hero-gradient":    "linear-gradient(145deg, #EFF6FF 0%, #E0F2FE 55%, #F0FDF4 100%)",
-        "section-gradient": "linear-gradient(180deg, #EFF6FF 0%, #FFFFFF 100%)",
-        "card-gradient":    "linear-gradient(135deg, #FFFFFF 0%, #EFF6FF 100%)",
-        "dark-gradient":    "linear-gradient(135deg, #0A1628 0%, #0F1F4B 60%, #1B3A8C 100%)",
+        "cobalt-gradient":  "linear-gradient(135deg, #8B6520 0%, #C9A84C 100%)",
+        "cyan-gradient":    "linear-gradient(135deg, #C9A84C 0%, #A07828 100%)",
+        "green-gradient":   "linear-gradient(135deg, #8B6520 0%, #B8960B 100%)",
+        "hero-gradient":    "linear-gradient(145deg, #FAF7F0 0%, #F5EDD8 55%, #FAF7F0 100%)",
+        "section-gradient": "linear-gradient(180deg, #FAF7F0 0%, #FFFFFF 100%)",
+        "card-gradient":    "linear-gradient(135deg, #FFFFFF 0%, #FAF7F0 100%)",
+        "dark-gradient":    "linear-gradient(135deg, #0D0D0D 0%, #1A1410 60%, #2C2010 100%)",
       },
       keyframes: {
         "accordion-down": {

@@ -17,132 +17,124 @@ interface Review {
 
 const REVIEWS: Review[] = [
   {
-    name: "Dr Adeeb Ahsan",
-    initials: "DA",
+    name: "Azhar Churikhan",
+    initials: "AC",
     color: "bg-apex-cobalt",
     rating: 5,
-    time: "6 months ago",
-    text: "The dentist here is extremely skilled and professional. The entire treatment was done with great care and almost no pain — truly a near pain-free experience! The doctor explains every step clearly and makes you feel comfortable throughout the procedure. Highly recommended for anyone looking for quality dental care.",
+    time: "recently",
+    text: "Recently visited Dr. Naumaan's Sigma Dental Care for a routine check-up and appreciated the professionalism, clinic environment, and overall patient care.",
   },
   {
-    name: "Iffat Fathima",
-    initials: "IF",
+    name: "Hubballi Squad",
+    initials: "HS",
     color: "bg-apex-cyan",
     rating: 5,
-    time: "5 months ago",
-    text: "I had a root canal treatment here. The doctors are very cooperative and experienced in their field. Good experience. Recommend it to everyone.",
+    time: "recently",
+    text: "One of the best dental clinics in the city. Highly recommended. Praised the advanced machines, quality treatment standards, and modern clinic setup.",
   },
   {
-    name: "NUZHAT SANADI",
-    initials: "NS",
-    color: "bg-purple-500",
-    rating: 5,
-    time: "a year ago",
-    text: "I had a severe toothache over the weekend, and this clinic was able to fit me in right away. Dr. Zaki was fantastic — he quickly diagnosed the issue and provided relief. I'm so grateful for their prompt and caring service.",
-  },
-  {
-    name: "MOHAMMED AZAM KHAN",
-    initials: "MK",
-    color: "bg-apex-cobalt",
-    rating: 5,
-    time: "a year ago",
-    text: "Visited from Bangalore for root canal and wisdom tooth extraction. Very much satisfied by the treatment done by very professional and experienced Dr. Shafi and Dr. Zaki.",
-  },
-  {
-    name: "Well Wish",
-    initials: "WW",
-    color: "bg-apex-green",
-    rating: 5,
-    time: "a year ago",
-    text: "Painless Treatment! Dr. Zaki was so gentle and made sure I was comfortable at every step. My tooth removal was painless, and they even gave me tips for better oral care.",
-  },
-  {
-    name: "Basheera Harlapur",
-    initials: "BH",
-    color: "bg-teal-500",
-    rating: 5,
-    time: "9 months ago",
-    text: "It was inspiring to witness such a well-run clinic — from a student's perspective. Highly recommended for anyone seeking quality dental care or clinical exposure.",
-  },
-  {
-    name: "Irfan",
-    initials: "IR",
-    color: "bg-apex-cobalt-mid",
-    rating: 5,
-    time: "3 years ago",
-    text: "I really appreciate the treatment and service by the doctors in this clinic. My tooth issue was fixed in a single visit and the treatment is much effective. I REALLY RECOMMEND APEX DENTAL CLINIC.",
-  },
-  {
-    name: "anita gudihal",
-    initials: "AG",
-    color: "bg-rose-500",
-    rating: 5,
-    time: "a year ago",
-    text: "Had a very good treatment with well qualified doctors. Will be happy to recommend for dental related issues.",
-  },
-  {
-    name: "Afzal Savanur",
-    initials: "AS",
-    color: "bg-amber-500",
-    rating: 5,
-    time: "4 months ago",
-    text: "Good experienced doctors. Treatment is for reasonable rates.",
-  },
-  {
-    name: "Furkhan Ahmed Mulla",
-    initials: "FA",
+    name: "Jawaad Maniyar",
+    initials: "JM",
     color: "bg-indigo-500",
     rating: 5,
-    time: "a year ago",
-    text: "Best dental clinic. Well qualified Doctor.",
+    time: "recently",
+    text: "I recently visited Dr. Naumaan's Sigma Dental Care and was thoroughly impressed with the exceptional service and care I received. The entire team, from the reception to the dental staff, were friendly, professional, and made me feel at ease.",
   },
   {
-    name: "Md umair Savanur",
-    initials: "MU",
-    color: "bg-apex-cyan",
+    name: "Aqsa Khan",
+    initials: "AK",
+    color: "bg-purple-500",
     rating: 5,
-    time: "6 months ago",
-    text: "Highly experienced doctors, good treatment.",
+    time: "recently",
+    text: "Dr. Naumaan's Sigma Dental Care provides excellent care with sterilised equipment, maintaining a clean and hygienic environment. Their high standard of care ensures a safe and comfortable experience.",
   },
   {
-    name: "Sumitra Goudar",
-    initials: "SG",
-    color: "bg-emerald-500",
+    name: "Naresh Illur",
+    initials: "NI",
+    color: "bg-teal-500",
     rating: 5,
-    time: "4 months ago",
-    text: "Great treatment and care.",
+    time: "recently",
+    text: "Excellent service at this dental clinic. Dr. Naumaan Mujawar and his staff are professional, friendly, and caring. The clinic is clean and uses modern technology. My recent visit for root canal treatment and filling was quick, painless, and well-explained. Highly recommend for quality dental care!",
   },
   {
-    name: "Zameer Mulla",
-    initials: "ZM",
-    color: "bg-violet-500",
+    name: "Chetana V Hiremath",
+    initials: "CH",
+    color: "bg-rose-500",
     rating: 5,
-    time: "3 months ago",
-    text: "Good clinic and doctor.",
+    time: "recently",
+    text: "Dr. Naumaan did an excellent job with my root canal. The procedure was smooth and pain-free, and he made sure I was comfortable throughout. A great experience overall—highly recommended!",
   },
   {
-    name: "subiya rk",
-    initials: "SR",
-    color: "bg-pink-500",
+    name: "Santosh Nargund",
+    initials: "SN",
+    color: "bg-apex-cobalt-mid",
     rating: 5,
-    time: "a year ago",
-    text: "Very good and professional doctors. Thank you.",
+    time: "recently",
+    text: "Had a very good experience being treated by Dr. Naumaan. Appreciate his caring, delicate, and professional approach. If you're looking for a hygienic and well-equipped dental treatment facility, Sigma Dental Care is highly recommended.",
   },
   {
-    name: "Jkhk",
-    initials: "JK",
-    color: "bg-orange-500",
-    rating: 5,
-    time: "a year ago",
-    text: "Had implant treatment done by Dr. Zaki, also wisdom tooth removal. Great experience overall.",
-  },
-  {
-    name: "Shahesthan Anjum",
-    initials: "SA",
+    name: "Dr. Rajesh Naik",
+    initials: "RN",
     color: "bg-apex-green",
     rating: 5,
-    time: "3 months ago",
-    text: "Good.",
+    time: "recently",
+    text: "Visited for my routine check-up and root canal treatment. Clean and sterile environment, strict hygiene protocols, and the best guidance on oral hygiene and care.",
+  },
+  {
+    name: "Nikhil Rati",
+    initials: "NR",
+    color: "bg-amber-500",
+    rating: 5,
+    time: "recently",
+    text: "I recently underwent a filling procedure at the clinic, and I'm pleased to report there was no discomfort throughout. The clinic impresses with its extensive array of instruments and impeccable cleanliness standards.",
+  },
+  {
+    name: "Biker RaghavD",
+    initials: "BR",
+    color: "bg-emerald-500",
+    rating: 5,
+    time: "recently",
+    text: "Completed my periodic dental care. They have the right expertise with advanced machines, and the relaxing environment makes the dental experience calm and comfortable.",
+  },
+  {
+    name: "Vishal Joshi",
+    initials: "VJ",
+    color: "bg-violet-500",
+    rating: 5,
+    time: "recently",
+    text: "I had a root canal done for the second time and this was the best experience till date. They have a very well-equipped and sterile environment. Thank you for the wonderful treatment!",
+  },
+  {
+    name: "Prajwal N",
+    initials: "PN",
+    color: "bg-apex-cobalt",
+    rating: 5,
+    time: "recently",
+    text: "Dr. Naumaan has a very good team of experts and assistants. The clinic is very well managed and exceptionally clean and hygienic.",
+  },
+  {
+    name: "Shanur Ali",
+    initials: "SA",
+    color: "bg-pink-500",
+    rating: 5,
+    time: "recently",
+    text: "Best RCT and highest quality crown done here.",
+  },
+  {
+    name: "Dr. Shanur Ali Allisahebanavar",
+    initials: "SS",
+    color: "bg-indigo-500",
+    rating: 5,
+    time: "recently",
+    text: "Best dental clinic in Hubli.",
+  },
+  {
+    name: "Shotgun X",
+    initials: "SX",
+    color: "bg-orange-500",
+    rating: 5,
+    time: "recently",
+    text: "Great experience.",
   },
 ];
 
@@ -334,14 +326,14 @@ function ReviewSlider() {
 
 /* ─── Section ───────────────────────────────────────────────── */
 const GOOGLE_WRITE_URL =
-  "https://www.google.com/maps/place/Apex+dental+clinic+and+implant+center/@15.363364,75.1464938,1048m/data=!3m1!1e3!4m8!3m7!1s0x3bb8d719691f3c1b:0xf2f87fc7ad58c89a!8m2!3d15.363364!4d75.1490687!9m1!1b1!16s%2Fg%2F11gy743mdw?entry=ttu&g_ep=EgoyMDI2MDQyMi4wIKXMDSoASAFQAw%3D%3D";
+  "https://www.google.com/maps/search/Sigma+Dental+Care+Naumaan+Hubli";
 
 export function GoogleReviews() {
   return (
     <section
       id="google-reviews"
       className="py-20 lg:py-28 relative overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #F0F5FF 50%, #ffffff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FAF7F0 50%, #ffffff 100%)" }}
     >
       {/* Blobs */}
       <div className="absolute top-0 left-0 w-[400px] h-[400px] bg-amber-400/5 blur-3xl rounded-full pointer-events-none" />
@@ -363,7 +355,7 @@ export function GoogleReviews() {
 
           {/* Aggregate badge */}
           <div className="mt-6 inline-flex items-center gap-3 px-5 py-3 bg-white rounded-2xl border border-apex-border shadow-card">
-            <img src="/images/tooth.webp" alt="Tooth logo" className="w-7 h-7 object-contain flex-shrink-0" />
+            <img src="/sigma-dental-logo.webp" alt="Sigma Dental Care logo" className="w-7 h-7 object-contain flex-shrink-0" />
             <div className="flex items-center gap-2.5">
               <span className="text-2xl font-normal text-apex-navy leading-none">4.9</span>
               <div>
@@ -390,7 +382,7 @@ export function GoogleReviews() {
             target="_blank"
             rel="noopener noreferrer"
             id="google-write-review-btn"
-            className="inline-flex items-center gap-2.5 px-8 py-4 bg-cobalt-gradient text-white font-normal text-sm rounded-full shadow-button hover:shadow-[0_6px_28px_rgba(27,58,140,0.42)] hover:scale-[1.02] transition-all duration-200 group"
+            className="inline-flex items-center gap-2.5 px-8 py-4 bg-cobalt-gradient text-white font-normal text-sm rounded-full shadow-button hover:shadow-[0_6px_28px_rgba(160,120,40,0.44)] hover:scale-[1.02] transition-all duration-200 group"
           >
             <PenLine className="w-4 h-4" />
             Write a Review on Google

@@ -52,8 +52,8 @@ const TESTIMONIALS: Testimonial[] = [
       "Full-coverage ceramic crowns on all affected teeth",
       "Gum health restoration & final polish",
     ],
-    beforeImg: "/images/testimonials/Before 1.webp",
-    afterImg: "/images/testimonials/After 1.webp",
+    beforeImg: "/images/testimonials/b1.webp",
+    afterImg: "/images/testimonials/a1.webp",
     beforeLabel: "Before",
     afterLabel: "After",
     treatmentDuration: "Comprehensive Care",
@@ -72,8 +72,8 @@ const TESTIMONIALS: Testimonial[] = [
       "Regular adjustments & progress monitoring",
       "Retention protocol & long-term follow-up",
     ],
-    beforeImg: "/images/testimonials/Before 2.webp",
-    afterImg: "/images/testimonials/After 2.webp",
+    beforeImg: "/images/testimonials/b2.webp",
+    afterImg: "/images/testimonials/a2.webp",
     beforeLabel: "Before",
     afterLabel: "After",
     treatmentDuration: "Advanced Alignment",
@@ -147,14 +147,17 @@ function BeforeAfterSlider({
       />
 
       {/* Before label */}
-      <span className="absolute top-3 left-3 px-2.5 py-1 text-[10px] font-normal uppercase tracking-widest bg-black/50 text-white rounded-md backdrop-blur-sm">
+      <span
+        className="absolute top-3 left-3 px-2.5 py-1 text-[10px] font-normal uppercase tracking-widest bg-black/55 text-white rounded-md backdrop-blur-sm transition-opacity duration-200"
+        style={{ opacity: sliderPos > 15 ? 1 : 0 }}
+      >
         {beforeLabel}
       </span>
 
       {/* After label */}
       <span
         className="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-normal uppercase tracking-widest rounded-md backdrop-blur-sm transition-opacity duration-200"
-        style={{ background: "rgba(27,58,140,0.80)", color: "#fff", opacity: sliderPos < 85 ? 1 : 0 }}
+        style={{ background: "rgba(160,120,40,0.85)", color: "#fff", opacity: sliderPos < 85 ? 1 : 0 }}
       >
         {afterLabel}
       </span>
@@ -217,7 +220,7 @@ export function TestimonialsSection() {
     <section
       id="testimonials"
       className="py-20 lg:py-28 relative overflow-hidden"
-      style={{ background: "linear-gradient(160deg, #EFF6FF 0%, #FFFFFF 45%, #F0F5FF 100%)" }}
+      style={{ background: "linear-gradient(160deg, #FAF7F0 0%, #FFFFFF 45%, #FEF9E7 100%)" }}
     >
       {/* Blobs */}
       <div className="absolute -top-40 -left-40 w-[560px] h-[560px] rounded-full bg-apex-cobalt/4 blur-3xl pointer-events-none" />

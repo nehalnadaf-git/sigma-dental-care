@@ -20,89 +20,139 @@ const services: Service[] = [
   {
     title: "Dental Implants",
     description:
-      "Conventional & Basal Implantology — permanent, natural-looking tooth replacements planned with 3D precision by our certified implantologist.",
+      "Permanent, natural-looking tooth replacements carefully planned and placed for long-lasting results.",
     category: "speciality",
-    image: "/images/services/01_dental_implants.webp",
-    tag: "3D Precision Planning",
+    image: "/images/services/05_dental_implants.webp",
+    tag: "Precision Planning",
   },
   {
-    title: "Facial Trauma",
-    description:
-      "Expert surgical management of facial injuries including fractures, lacerations and complex soft tissue trauma.",
-    category: "speciality",
-    image: "/images/services/02_facial_trauma.webp",
-    tag: "Emergency Care",
-  },
-  {
-    title: "Cleft Treatment",
-    description:
-      "Comprehensive cleft lip and palate care — surgical correction and long-term functional rehabilitation.",
-    category: "speciality",
-    image: "/images/services/03_cleft_treatment.webp",
-    tag: "Lifelong Rehabilitation",
-  },
-  {
-    title: "Oral Cancer Treatment",
-    description:
-      "Early detection, biopsy, and complete management of oral cancers and pre-malignant lesions.",
-    category: "speciality",
-    image: "/images/services/04_oral_cancer.webp",
-    tag: "Early Detection",
-  },
-  {
-    title: "Root Canal Treatment",
+    title: "Root Canals",
     description:
       "Painless RCT using modern rotary instruments — save your natural tooth and eliminate infection fast.",
-    category: "treatment",
-    image: "/images/services/05_root_canal.webp",
+    category: "speciality",
+    image: "/images/services/14_root_canals.webp",
     tag: "Painless Procedure",
   },
   {
-    title: "Orthodontic Treatment",
+    title: "Oral Surgery",
     description:
-      "Metal braces, ceramic braces, and aligner therapy to correct misalignment for all ages.",
-    category: "treatment",
-    image: "/images/services/06_orthodontics.webp",
-    tag: "Braces & Aligners",
+      "Minimal invasive dentistry, surgical tooth extractions, and oral & maxillofacial procedures.",
+    category: "speciality",
+    image: "/images/services/oral_surgery.webp",
+    tag: "Expert Surgeons",
   },
   {
-    title: "Fixed Partial Denture",
+    title: "Emergency Care",
     description:
-      "High-quality dental bridges (FPD) that restore function and aesthetics seamlessly.",
+      "Prompt, expert treatment for dental emergencies — from severe toothache to trauma and broken teeth.",
+    category: "speciality",
+    image: "/images/services/07_emergency_care.webp",
+    tag: "Same-Day Care",
+  },
+  {
+    title: "Cosmetic Procedures",
+    description:
+      "A full suite of aesthetic treatments to perfect your smile — from contouring to complete makeovers.",
+    category: "speciality",
+    image: "/images/services/04_cosmetic_procedures.webp",
+    tag: "Smile Design",
+  },
+  {
+    title: "Teeth Whitening",
+    description:
+      "Professional in-clinic whitening treatments for a noticeably brighter, confident smile.",
     category: "treatment",
-    image: "/images/services/07_fpd_bridge.webp",
+    image: "/images/services/01_teeth_whitening.webp",
+    tag: "Cosmetic Dentistry",
+  },
+  {
+    title: "Veneers & Crowns",
+    description:
+      "Dental laminates and fixed prosthodontics crafted for perfect aesthetics and durability.",
+    category: "treatment",
+    image: "/images/services/17_veneers_crowns.webp",
     tag: "Aesthetic Restoration",
   },
   {
-    title: "Laser Dentistry",
+    title: "Teeth Reshaping",
     description:
-      "Minimally invasive laser procedures for gum treatment, decay removal, and soft-tissue surgery.",
+      "Precise tooth contouring and reshaping to restore natural form, function and aesthetics.",
     category: "treatment",
-    image: "/images/services/08_laser_dentistry.webp",
-    tag: "Minimally Invasive",
+    image: "/images/services/16_teeth_reshaping.webp",
+    tag: "Precise Contouring",
   },
   {
-    title: "Scaling & Polishing",
+    title: "Dentures & Bridges",
+    description:
+      "High-quality removable and fixed prosthetics restoring function and natural appearance.",
+    category: "treatment",
+    image: "/images/services/06_dentures_bridges.webp",
+    tag: "Full Restoration",
+  },
+
+  {
+    title: "Fillings & Sealants",
+    description:
+      "Durable tooth-coloured fillings and protective sealants to stop decay and preserve healthy teeth.",
+    category: "treatment",
+    image: "/images/services/09_fillings_sealants.webp",
+    tag: "Decay Prevention",
+  },
+  {
+    title: "Extractions",
+    description:
+      "Safe, pain-managed tooth extractions including wisdom teeth, performed with expert care.",
+    category: "treatment",
+    image: "/images/services/08_extractions.webp",
+    tag: "Safe & Gentle",
+  },
+  {
+    title: "Mouth Guards",
+    description:
+      "Custom-fitted guards for sports protection, teeth grinding (bruxism), and jaw clenching.",
+    category: "treatment",
+    image: "/images/services/10_mouth_guards.webp",
+    tag: "Custom Fit",
+  },
+  {
+    title: "Paediatrics",
+    description:
+      "Gentle, child-friendly dental care ensuring healthy smiles from an early age.",
+    category: "treatment",
+    image: "/images/services/13_paediatrics.webp",
+    tag: "Kids Dental Care",
+  },
+  {
+    title: "Teeth Cleaning",
     description:
       "Professional deep cleaning to remove plaque, calculus and stains for healthier gums.",
     category: "treatment",
-    image: "/images/services/09_scaling_polishing.webp",
+    image: "/images/services/15_teeth_cleaning.webp",
     tag: "Preventive Care",
   },
   {
-    title: "Minor Oral Surgery",
+    title: "Check-ups",
     description:
-      "Tooth extractions, cyst removal, and minor surgical procedures in a comfortable, safe setting.",
+      "Comprehensive oral examinations to catch issues early and keep your dental health on track.",
     category: "treatment",
-    image: "/images/services/10_minor_oral_surgery.webp",
-    tag: "Safe & Comfortable",
+    image: "/images/services/03_checkups.webp",
+    tag: "Routine Care",
   },
+  {
+    title: "X-ray",
+    description:
+      "Digital dental X-rays for accurate diagnosis — fast, low-radiation, and highly detailed imaging.",
+    category: "treatment",
+    image: "/images/services/18_xray.webp",
+    tag: "Digital Imaging",
+  },
+
 ];
 
 const categoryConfig = {
   speciality: {
     accent: "from-apex-cobalt to-apex-cobalt-light",
-    glow: "group-hover:shadow-[0_16px_48px_rgba(27,58,140,0.22)]",
+    glow: "group-hover:shadow-[0_16px_48px_rgba(160,120,40,0.22)]",
     overlayFrom: "from-apex-cobalt/80",
     borderHover: "hover:border-apex-cobalt/30",
   },
@@ -179,14 +229,14 @@ function ServiceCard({ svc, animDelay = "0ms" }: ServiceCardProps) {
 }
 
 export function ServicesSection() {
-  const { ref, display } = useCountUp(13, 2, "+");
+  const { ref, display } = useCountUp(2, 2, "+");
   const [expanded, setExpanded] = useState(false);
 
   return (
     <section
       id="services"
       className="py-20 lg:py-28 relative overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #F0F5FF 0%, #ffffff 55%)" }}
+      style={{ background: "linear-gradient(180deg, #FAF7F0 0%, #ffffff 55%)" }}
     >
       {/* Decorative blobs */}
       <div className="absolute bottom-0 left-0 w-[480px] h-[280px] bg-apex-green/5 blur-3xl pointer-events-none rounded-full" />
@@ -200,13 +250,13 @@ export function ServicesSection() {
             <SectionLabel icon={Stethoscope} text="Our Services" />
             <h2 className="font-display text-[2rem] lg:text-[2.7rem] font-medium text-apex-navy leading-[1.08] tracking-[-0.03em] mt-5">
               Complete care —{" "}
-              <span className="text-gradient">10 specialities</span>
+              <span className="text-gradient">16 services</span>
               <br className="hidden sm:block" />
               {" "}under one roof
             </h2>
             <p className="text-base text-apex-muted leading-relaxed mt-4 max-w-[480px]">
-              From preventive dentistry to advanced oral surgery — the full spectrum of dental
-              care at Keshwapur, Hubli.
+              From preventive check-ups to advanced oral surgery — the full spectrum of dental
+              care at Gokul Road, Hubli.
             </p>
           </ScrollReveal>
 
@@ -221,35 +271,42 @@ export function ServicesSection() {
           </ScrollReveal>
         </div>
 
-        {/* ── Unified single grid — all 10 cards ── */}
+        {/* ── First 6 cards — always visible ── */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {/* First 6 — always visible */}
           {services.slice(0, 6).map((svc, i) => (
             <ScrollReveal key={svc.title} variant="scale-up" delay={0.04 + i * 0.04} duration={0.5} start="top 95%">
               <ServiceCard svc={svc} />
             </ScrollReveal>
           ))}
+        </div>
 
-          {/* Last 4 — animate in/out inline within the same grid */}
-          {services.slice(6).map((svc, i) => (
-            <div
-              key={svc.title}
-              style={{
-                overflow: "hidden",
-                maxHeight: expanded ? "600px" : "0px",
-                opacity: expanded ? 1 : 0,
-                transform: expanded ? "translateY(0)" : "translateY(16px)",
-                transition: `max-height 0.55s cubic-bezier(0.25,0.46,0.45,0.94) ${i * 70}ms, opacity 0.45s ease ${i * 70}ms, transform 0.45s ease ${i * 70}ms`,
-                pointerEvents: expanded ? "auto" : "none",
-              }}
-            >
-              <ServiceCard svc={svc} animDelay={`${i * 70}ms`} />
-            </div>
-          ))}
+        {/* ── Remaining cards — collapse to true zero height ── */}
+        <div
+          style={{
+            overflow: "hidden",
+            maxHeight: expanded ? "2000px" : "0px",
+            opacity: expanded ? 1 : 0,
+            transition: "max-height 0.6s cubic-bezier(0.25,0.46,0.45,0.94), opacity 0.4s ease",
+          }}
+        >
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+            {services.slice(6).map((svc, i) => (
+              <div
+                key={svc.title}
+                style={{
+                  transform: expanded ? "translateY(0)" : "translateY(16px)",
+                  transition: `transform 0.45s ease ${i * 70}ms`,
+                  pointerEvents: expanded ? "auto" : "none",
+                }}
+              >
+                <ServiceCard svc={svc} animDelay={`${i * 70}ms`} />
+              </div>
+            ))}
+          </div>
         </div>
 
         {/* ── Toggle button ── */}
-        <div className="mt-10 flex justify-center">
+        <div className="mt-8 flex justify-center">
           <button
             id="view-all-services-btn"
             onClick={() => setExpanded((prev) => !prev)}

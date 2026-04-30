@@ -53,7 +53,7 @@ export function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-[13px] font-normal text-apex-slate hover:text-apex-cobalt transition-colors duration-200 relative group uppercase tracking-wider"
+                className="text-[13px] font-normal text-apex-navy/70 hover:text-apex-cobalt transition-colors duration-200 relative group uppercase tracking-wider"
               >
                 {link.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-[1.5px] bg-apex-cobalt rounded-full group-hover:w-full transition-all duration-300" />
@@ -65,16 +65,16 @@ export function Navbar() {
         </div>
 
         {/* ── Center Branding ── */}
-        <a href="#" className="flex items-center gap-3 group flex-shrink-0 px-6" aria-label="Apex Dental Home">
+        <a href="#" className="flex items-center gap-3 group flex-shrink-0 px-6" aria-label="Sigma Dental Care Home">
           <div className="w-8 h-8 opacity-90">
-            <img src="/images/tooth.webp" alt="Apex Dental logo" className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" />
+            <img src="/sigma-dental-logo.webp" alt="Sigma Dental Care logo" className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" />
           </div>
           <div className="flex flex-col justify-center">
             <span className="block text-[13px] font-medium text-apex-navy tracking-[0.05em] font-display leading-none uppercase mb-1">
-              Apex Dental
+              Sigma Dental
             </span>
             <span className="block text-[8px] font-normal text-apex-muted tracking-[0.12em] uppercase leading-none opacity-80">
-              Clinic and Implant Center
+              Care by Dr. Naumaan
             </span>
           </div>
         </a>
@@ -87,7 +87,7 @@ export function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-[13px] font-normal text-apex-slate hover:text-apex-cobalt transition-colors duration-200 relative group uppercase tracking-wider"
+                className="text-[13px] font-normal text-apex-navy/70 hover:text-apex-cobalt transition-colors duration-200 relative group uppercase tracking-wider"
               >
                 {link.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-[1.5px] bg-apex-cobalt rounded-full group-hover:w-full transition-all duration-300" />
@@ -114,7 +114,7 @@ export function Navbar() {
       <div
         className="fixed inset-0 z-[60] lg:hidden"
         style={{
-          background: "rgba(7,20,34,0.75)",
+          background: "rgba(13,10,6,0.75)",
           backdropFilter: "blur(8px)",
           opacity: mobileOpen ? 1 : 0,
           pointerEvents: mobileOpen ? "auto" : "none",
@@ -127,7 +127,7 @@ export function Navbar() {
       <div
         className="fixed top-0 right-0 bottom-0 w-[85vw] max-w-[340px] z-[70] lg:hidden flex flex-col overflow-hidden"
         style={{
-          background: "linear-gradient(160deg, #071422 0%, #0B1D36 60%, #0F2850 100%)",
+          background: "#000000",
           transform: mobileOpen ? "translateX(0)" : "translateX(100%)",
           transition: "transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94)",
           boxShadow: "-16px 0 60px rgba(0,0,0,0.5)",
@@ -159,7 +159,7 @@ export function Navbar() {
                 onClick={() => setMobileOpen(false)}
                 className="group py-3 transition-all duration-200"
               >
-                <span className="text-[17px] font-normal text-white/70 group-hover:text-white transition-colors"
+                <span className="text-[17px] font-normal text-white/60 group-hover:text-apex-cobalt-mid transition-colors"
                   style={{ fontFamily: "inherit", letterSpacing: "0.01em" }}>
                   {link.label}
                 </span>
@@ -170,7 +170,7 @@ export function Navbar() {
           {/* Tooth image — floating right, like footer */}
           <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[130px] pointer-events-none select-none"
             style={{ filter: "drop-shadow(0 8px 40px rgba(14,165,233,0.18))" }}>
-            <img src="/images/tooth.webp" alt="3D tooth" className="w-full object-contain opacity-90" />
+            <img src="/sigma-dental-logo.webp" alt="3D tooth" className="w-full object-contain opacity-90" />
           </div>
         </div>
 
@@ -179,14 +179,14 @@ export function Navbar() {
         <div className="px-4 pb-12 flex-shrink-0 overflow-hidden bg-black/10">
           <div
             className="text-white font-display whitespace-nowrap select-none leading-none text-center"
-            style={{ fontSize: "clamp(34px, 11vw, 44px)", fontWeight: 500, letterSpacing: "-0.03em" }}
+            style={{ fontSize: "clamp(28px, 9vw, 40px)", fontWeight: 500, letterSpacing: "-0.03em" }}
           >
-            .Apex Dental.
+            .Sigma Dental.
           </div>
           
           <div className="flex flex-col items-center mt-4">
             <p className="text-white/30 text-[9px] text-center tracking-[0.25em] uppercase">
-              Clinic and Implant Center
+              Care by Dr. Naumaan
             </p>
           </div>
         </div>

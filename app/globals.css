@@ -3,54 +3,54 @@
 @tailwind utilities;
 
 /* ─────────────────────────────────────────────────────────────
-   APEX DENTAL — Precision Medicine Editorial Design System
+   SIGMA DENTAL CARE — Premium Black & Gold Design System
    Typography: Inter (variable weight 300–900)
-   Aesthetic:  Luxury Clinical · Cobalt dominant · White precision
+   Aesthetic:  Obsidian Black · Warm Metallic Gold · Cream White
 ───────────────────────────────────────────────────────────── */
 
 @layer base {
   :root {
-    /* ── Shadcn/Radix tokens ── */
-    --background: 216 100% 98%;
-    --foreground: 220 40% 15%;
+    /* ── Shadcn/Radix tokens — remapped to gold ── */
+    --background: 40 30% 97%;
+    --foreground: 30 15% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 220 40% 15%;
+    --card-foreground: 30 15% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 220 40% 15%;
-    --primary: 224 68% 32%;
+    --popover-foreground: 30 15% 10%;
+    --primary: 38 63% 40%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 214 100% 97%;
-    --secondary-foreground: 224 68% 32%;
-    --muted: 214 32% 96%;
-    --muted-foreground: 215 20% 50%;
-    --accent: 199 89% 48%;
+    --secondary: 40 30% 95%;
+    --secondary-foreground: 38 63% 40%;
+    --muted: 40 20% 94%;
+    --muted-foreground: 30 10% 48%;
+    --accent: 43 72% 52%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
-    --border: 214 20% 88%;
-    --input: 214 20% 88%;
-    --ring: 224 68% 32%;
+    --border: 38 28% 83%;
+    --input: 38 28% 83%;
+    --ring: 38 63% 40%;
     --radius: 0.75rem;
-    --sidebar-background: 224 68% 10%;
-    --sidebar-foreground: 214 32% 80%;
-    --sidebar-primary: 224 68% 32%;
+    --sidebar-background: 30 20% 8%;
+    --sidebar-foreground: 40 20% 75%;
+    --sidebar-primary: 43 72% 52%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 214 100% 97%;
-    --sidebar-accent-foreground: 224 68% 32%;
-    --sidebar-border: 224 68% 20%;
-    --sidebar-ring: 199 89% 48%;
+    --sidebar-accent: 40 30% 95%;
+    --sidebar-accent-foreground: 38 63% 40%;
+    --sidebar-border: 30 15% 18%;
+    --sidebar-ring: 43 72% 52%;
 
-    /* ── Apex Brand tokens ── */
-    --apex-cobalt:       #1B3A8C;
-    --apex-cobalt-mid:   #2554CC;
-    --apex-cobalt-light: #3B6EF0;
-    --apex-cyan:         #0EA5E9;
-    --apex-navy:         #0F1F4B;
-    --apex-green:        #10B981;
-    --apex-slate:        #334155;
-    --apex-muted-txt:    #64748B;
-    --apex-border-clr:   #DDE3EE;
-    --apex-pearl:        #F0F5FF;
+    /* ── Sigma Brand tokens ── */
+    --apex-cobalt:       #A07828;   /* rich antique gold */
+    --apex-cobalt-mid:   #C9A84C;   /* bright warm gold */
+    --apex-cobalt-light: #E8C97E;   /* champagne */
+    --apex-cyan:         #D4AF37;   /* classic gold */
+    --apex-navy:         #0D0D0D;   /* obsidian black */
+    --apex-green:        #B8960B;   /* deep antique gold */
+    --apex-slate:        #2C2820;   /* dark charcoal */
+    --apex-muted-txt:    #7A6F62;   /* warm taupe */
+    --apex-border-clr:   #E8DFC8;   /* gold-tinted border */
+    --apex-pearl:        #FAF7F0;   /* warm cream */
     --apex-white:        #FFFFFF;
   }
 
@@ -71,11 +71,11 @@
 
   * { @apply border-apex-border; }
 
-  /* ── Custom scrollbar ─────────────────────────────── */
+  /* ── Custom scrollbar — gold ─────────────────────── */
   ::-webkit-scrollbar { width: 4px; }
-  ::-webkit-scrollbar-track { background: #EFF6FF; }
-  ::-webkit-scrollbar-thumb { background: #1B3A8C; border-radius: 4px; }
-  ::-webkit-scrollbar-thumb:hover { background: #0EA5E9; }
+  ::-webkit-scrollbar-track { background: #FAF7F0; }
+  ::-webkit-scrollbar-thumb { background: #A07828; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #C9A84C; }
 }
 
 /* ─────────────────────────────────────────────────────────────
@@ -91,55 +91,58 @@
 
   .text-balance { text-wrap: balance; }
 
+  /* Gold gradient text — the signature Sigma look */
   .text-gradient {
-    background: linear-gradient(105deg, #1B3A8C 0%, #2554CC 50%, #0EA5E9 100%);
+    background: linear-gradient(105deg, #8B6520 0%, #C9A84C 45%, #E8C97E 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
   .text-gradient-cyan {
-    background: linear-gradient(90deg, #38BDF8 0%, #0EA5E9 100%);
+    background: linear-gradient(90deg, #D4AF37 0%, #C9A84C 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
   .text-gradient-green {
-    background: linear-gradient(90deg, #059669 0%, #10B981 100%);
+    background: linear-gradient(90deg, #8B6520 0%, #B8960B 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .glass-card {
-    background: rgba(255, 255, 255, 0.88);
+    background: rgba(255, 253, 248, 0.90);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(203, 213, 225, 0.45);
+    border: 1px solid rgba(232, 223, 200, 0.55);
   }
   .glass-dark {
-    background: rgba(15, 31, 75, 0.78);
+    background: rgba(13, 13, 13, 0.82);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(201, 168, 76, 0.18);
   }
 
-  .bg-cobalt-gradient { background: linear-gradient(135deg, #1B3A8C 0%, #2554CC 100%); }
-  .bg-dark-gradient   { background: linear-gradient(135deg, #0A1628 0%, #0F1F4B 60%, #1B3A8C 100%); }
-  .bg-hero-gradient   { background: linear-gradient(145deg, #EFF6FF 0%, #E0F2FE 55%, #F0FDF4 100%); }
-  .bg-cyan-gradient   { background: linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%); }
-  .bg-green-gradient  { background: linear-gradient(135deg, #059669 0%, #10B981 100%); }
+  /* Core gradient utilities */
+  .bg-cobalt-gradient { background: linear-gradient(135deg, #8B6520 0%, #C9A84C 100%); }
+  .bg-dark-gradient   { background: linear-gradient(135deg, #0D0D0D 0%, #1A1410 60%, #2C2010 100%); }
+  .bg-hero-gradient   { background: linear-gradient(145deg, #FAF7F0 0%, #F5EDD8 55%, #FAF7F0 100%); }
+  .bg-cyan-gradient   { background: linear-gradient(135deg, #C9A84C 0%, #A07828 100%); }
+  .bg-green-gradient  { background: linear-gradient(135deg, #8B6520 0%, #B8960B 100%); }
 
   .section-white  { background: #ffffff; }
-  .section-pearl  { background: linear-gradient(180deg, #F0F5FF 0%, #ffffff 100%); }
-  .section-subtle { background: linear-gradient(180deg, #EFF6FF 0%, #ffffff 60%); }
-  .section-dark   { background: linear-gradient(160deg, #0A1628 0%, #0F1F4B 50%, #1B3A8C 100%); }
+  .section-pearl  { background: linear-gradient(180deg, #FAF7F0 0%, #ffffff 100%); }
+  .section-subtle { background: linear-gradient(180deg, #FAF7F0 0%, #ffffff 60%); }
+  .section-dark   { background: linear-gradient(160deg, #0D0D0D 0%, #1A1410 50%, #2C2010 100%); }
 
+  /* Gold-tinted dot grid */
   .dot-pattern {
-    background-image: radial-gradient(circle, rgba(27,58,140,0.06) 1px, transparent 1px);
+    background-image: radial-gradient(circle, rgba(160,120,40,0.07) 1px, transparent 1px);
     background-size: 24px 24px;
   }
   .dot-pattern-dense {
-    background-image: radial-gradient(circle, rgba(27,58,140,0.08) 1px, transparent 1px);
+    background-image: radial-gradient(circle, rgba(160,120,40,0.09) 1px, transparent 1px);
     background-size: 16px 16px;
   }
 
@@ -148,8 +151,8 @@
       -45deg,
       transparent,
       transparent 6px,
-      rgba(27,58,140,0.04) 6px,
-      rgba(27,58,140,0.04) 7px
+      rgba(160,120,40,0.04) 6px,
+      rgba(160,120,40,0.04) 7px
     );
   }
 
@@ -168,11 +171,12 @@
   .border-gradient-cobalt {
     border: 1.5px solid transparent;
     background: linear-gradient(white, white) padding-box,
-                linear-gradient(135deg, #1B3A8C 0%, #0EA5E9 100%) border-box;
+                linear-gradient(135deg, #A07828 0%, #D4AF37 100%) border-box;
   }
 
+  /* Animated gold shimmer text */
   .shimmer-text {
-    background: linear-gradient(90deg, #1B3A8C 0%, #0EA5E9 40%, #10B981 65%, #1B3A8C 100%);
+    background: linear-gradient(90deg, #8B6520 0%, #D4AF37 35%, #E8C97E 55%, #C9A84C 75%, #8B6520 100%);
     background-size: 250% auto;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -193,18 +197,18 @@
 
   .card-premium {
     background: #ffffff;
-    border: 1px solid #DDE3EE;
+    border: 1px solid #E8DFC8;
     border-radius: 20px;
-    box-shadow: 0 2px 12px rgba(27,58,140,0.06), 0 1px 3px rgba(0,0,0,0.04);
+    box-shadow: 0 2px 12px rgba(160,120,40,0.07), 0 1px 3px rgba(0,0,0,0.04);
     transition: box-shadow 0.3s ease, transform 0.3s ease;
   }
   .card-premium:hover {
-    box-shadow: 0 12px 40px rgba(27,58,140,0.14), 0 4px 12px rgba(0,0,0,0.06);
+    box-shadow: 0 12px 40px rgba(160,120,40,0.16), 0 4px 12px rgba(0,0,0,0.06);
     transform: translateY(-3px);
   }
 
   .accent-bar {
-    border-left: 3px solid #1B3A8C;
+    border-left: 3px solid #A07828;
     padding-left: 1rem;
   }
 
@@ -257,8 +261,8 @@
     to   { opacity: 1; transform: scale(1); }
   }
   @keyframes glow-pulse {
-    0%, 100% { box-shadow: 0 0 20px rgba(27,58,140,0.15); }
-    50%      { box-shadow: 0 0 40px rgba(27,58,140,0.30); }
+    0%, 100% { box-shadow: 0 0 20px rgba(160,120,40,0.18); }
+    50%      { box-shadow: 0 0 44px rgba(201,168,76,0.36); }
   }
   @keyframes count-up {
     from { opacity: 0; transform: translateY(10px); }
@@ -266,5 +270,5 @@
   }
 }
 
-.font-display { font-family: 'Outfit', sans-serif; }
-.font-tempting { font-family: 'Pinyon Script', cursive; }
+.font-display { font-family: var(--font-outfit), 'Outfit', sans-serif; }
+.font-tempting { font-family: var(--font-pinyon), 'Pinyon Script', cursive; }

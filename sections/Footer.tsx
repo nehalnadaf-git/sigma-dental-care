@@ -13,7 +13,7 @@ export function Footer() {
   return (
     <footer
       className="relative overflow-hidden"
-      style={{ background: "linear-gradient(160deg, #071422 0%, #0B1D36 50%, #0F2850 100%)" }}
+      style={{ background: "#000000" }}
     >
       {/* ── 3-color top stripe ── */}
       <div className="h-[3px] w-full bg-gradient-to-r from-apex-cobalt via-apex-cyan to-apex-green" />
@@ -34,8 +34,8 @@ export function Footer() {
             {/* Subtle glow under tooth */}
             <div className="absolute bottom-0 left-10 w-52 h-16 bg-apex-cyan/10 blur-3xl rounded-full pointer-events-none" />
             <img
-              src="/images/tooth.webp"
-              alt="3D dental tooth — Apex Dental Clinic"
+              src="/sigma-dental-logo.webp"
+              alt="3D dental tooth — Sigma Dental Care"
               className="relative z-10 w-[260px] xl:w-[300px] select-none object-contain"
               draggable={false}
               loading="lazy"
@@ -52,7 +52,7 @@ export function Footer() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-[17px] font-normal text-white/55 hover:text-apex-cyan transition-colors duration-200 tracking-[-0.01em]"
+                    className="text-[17px] font-normal text-white/50 hover:text-apex-cobalt-mid transition-colors duration-200 tracking-[-0.01em]"
                   >
                     {link.label}
                   </a>
@@ -65,27 +65,19 @@ export function Footer() {
           <div className="flex flex-col justify-between pt-16 pb-10">
             {/* Contact info */}
             <div className="space-y-4">
-              <p className="text-sm text-apex-cyan/80 leading-relaxed max-w-[220px]">
-                Gadagkar Complex, Opp. Azad Colony,<br />
-                Sulla Road, Keshwapur,<br />
-                Hubli — 580023, Karnataka
+              <p className="text-sm text-apex-cobalt-mid/70 leading-relaxed max-w-[220px]">
+                Siddhipriya Arcade, Opp. RSS Bhavan,<br />
+                Heggeri Colony, Gokul Road,<br />
+                Hubballi — 580030, Karnataka
               </p>
-              <a href="mailto:zakiloharomfs@gmail.com"
-                className="block text-sm text-apex-cyan/80 hover:text-apex-cyan transition-colors">
-                zakiloharomfs@gmail.com
-              </a>
-              <a href="mailto:dt.shafiroyal@gmail.com"
-                className="block text-sm text-apex-cyan/80 hover:text-apex-cyan transition-colors">
-                dt.shafiroyal@gmail.com
+              <a href="mailto:sigmadental@gmail.com"
+                className="block text-sm text-apex-cobalt-mid/70 hover:text-apex-cobalt-mid transition-colors">
+                sigmadental@gmail.com
               </a>
               <div className="space-y-1.5">
-                <a href="tel:9740195137"
-                  className="block text-sm text-apex-cyan/80 hover:text-apex-cyan transition-colors">
-                  +91 97401 95137
-                </a>
-                <a href="tel:7204615486"
-                  className="block text-sm text-apex-cyan/80 hover:text-apex-cyan transition-colors">
-                  +91 72046 15486
+                <a href="tel:07760282507"
+                  className="block text-sm text-apex-cobalt-mid/70 hover:text-apex-cobalt-mid transition-colors">
+                  +91 77602 82507
                 </a>
               </div>
             </div>
@@ -93,7 +85,7 @@ export function Footer() {
             {/* Social icons */}
             <div className="flex items-center gap-4 mt-10">
               {[MessageCircle].map((Icon, i) => (
-                <a key={i} href="https://wa.me/919740195137" target="_blank" rel="noopener noreferrer"
+                <a key={i} href="https://wa.me/917760282507" target="_blank" rel="noopener noreferrer"
                   className="text-white/30 hover:text-apex-cyan transition-colors duration-200">
                   <Icon className="w-5 h-5" />
                 </a>
@@ -112,7 +104,7 @@ export function Footer() {
                 {navLinks.map((link) => (
                   <li key={link.label}>
                     <a href={link.href}
-                      className="text-[16px] font-normal text-white/55 hover:text-apex-cyan transition-colors duration-200">
+                      className="text-[16px] font-normal text-white/50 hover:text-apex-cobalt-mid transition-colors duration-200">
                       {link.label}
                     </a>
                   </li>
@@ -124,7 +116,7 @@ export function Footer() {
             <div className="relative flex-shrink-0">
               <div className="absolute bottom-4 right-4 w-32 h-8 bg-apex-cyan/10 blur-2xl rounded-full pointer-events-none" />
               <img
-                src="/images/tooth.webp"
+                src="/sigma-dental-logo.webp"
                 alt="3D dental tooth"
                 className="relative z-10 w-[160px] select-none"
                 draggable={false}
@@ -136,21 +128,20 @@ export function Footer() {
 
           {/* Contact */}
           <div className="space-y-3">
-            <p className="text-sm text-apex-cyan/75 leading-relaxed">
-              Gadagkar Complex, Opp. Azad Colony,<br />
-              Sulla Road, Keshwapur, Hubli — 580023, Karnataka
+            <p className="text-sm text-apex-cobalt-mid/65 leading-relaxed">
+              Siddhipriya Arcade, Opp. RSS Bhavan,<br />
+              Heggeri Colony, Gokul Road, Hubballi — 580030, Karnataka
             </p>
-            <a href="mailto:zakiloharomfs@gmail.com"
-              className="block text-sm text-apex-cyan/75 break-all">
-              zakiloharomfs@gmail.com
+            <a href="mailto:sigmadental@gmail.com"
+              className="block text-sm text-apex-cobalt-mid/65 break-all">
+              sigmadental@gmail.com
             </a>
-            <a href="tel:9740195137" className="block text-sm text-apex-cyan/75">+91 97401 95137</a>
-            <a href="tel:7204615486" className="block text-sm text-apex-cyan/75">+91 72046 15486</a>
+            <a href="tel:07760282507" className="block text-sm text-apex-cobalt-mid/65">+91 77602 82507</a>
 
             {/* Social icons */}
             <div className="flex items-center gap-4 pt-2">
               {[MessageCircle].map((Icon, i) => (
-                <a key={i} href="https://wa.me/919740195137" target="_blank" rel="noopener noreferrer" 
+                <a key={i} href="https://wa.me/917760282507" target="_blank" rel="noopener noreferrer" 
                    className="text-white/30 hover:text-apex-cyan transition-colors">
                   <Icon className="w-5 h-5" />
                 </a>
@@ -163,18 +154,19 @@ export function Footer() {
       {/* ══════════════════════════════════════
           GIANT WORDMARK — ".Apex Dental."
       ══════════════════════════════════════ */}
-      <div className="overflow-hidden relative">
+      <div className="relative">
         <h2
-          className="font-display font-medium whitespace-nowrap select-none leading-none text-center"
+          className="font-display font-medium whitespace-nowrap select-none text-center"
           style={{
-            fontSize: "clamp(13vw, 17vw, 21vw)",
+            fontSize: "12.5vw",
             letterSpacing: "-0.04em",
-            paddingTop: "0.1em",
+            lineHeight: "1.2",
+            paddingTop: "0.08em",
             paddingBottom: "0.08em",
             color: "rgba(255, 255, 255, 1)",
           }}
         >
-          .Apex Dental.
+          .Sigma Dental.
         </h2>
       </div>
 
@@ -182,10 +174,10 @@ export function Footer() {
       <div className="pb-24 md:pb-0">
         <div className="max-w-[1200px] mx-auto px-6 sm:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
           <span className="text-xs text-white/20">
-            © 2026 Apex Dental Clinic &amp; Implant Center. All Rights Reserved.
+            © 2026 Sigma Dental Care by Dr. Naumaan. All Rights Reserved.
           </span>
           <span className="text-xs text-white/15">
-            Keshwapur, Hubli — Karnataka
+            Gokul Road, Hubli — Karnataka
           </span>
         </div>
       </div>

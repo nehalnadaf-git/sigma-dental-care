@@ -6,18 +6,22 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 import { SectionLabel } from "@/components/SectionLabel";
 
 const services = [
+  "Teeth Whitening",
+  "Check-ups",
+  "Cosmetic Procedures",
   "Dental Implants",
-  "Facial Trauma",
-  "Cleft Treatment",
-  "Oral Cancer Treatment",
-  "Root Canal Treatment",
-  "Orthodontic Treatment",
-  "Fixed Partial Denture",
-  "Laser Dentistry",
-  "Scaling & Polishing",
-  "Minor Oral Surgery",
-  "Tooth Reshaping",
-  "General Check-up",
+  "Dentures & Bridges",
+  "Emergency Care",
+  "Extractions",
+  "Fillings & Sealants",
+  "Mouth Guards",
+  "Oral Surgery",
+  "Paediatrics",
+  "Root Canals",
+  "Teeth Cleaning",
+  "Teeth Reshaping",
+  "Veneers & Crowns",
+  "X-ray",
 ];
 
 const contactItems = [
@@ -26,10 +30,11 @@ const contactItems = [
     title: "Clinic Address",
     content: (
       <>
-        <p className="text-sm font-normal text-apex-navy">Apex Dental Clinic &amp; Implant Center</p>
+        <p className="text-sm font-normal text-apex-navy">Sigma Dental Care by Dr. Naumaan</p>
         <p className="text-sm text-apex-muted mt-0.5 leading-relaxed">
-          Gadagkar Complex, Opp. Azad Colony,<br />
-          Sulla Road, Keshwapur, Hubli — Karnataka
+          Siddhipriya Arcade, Opp. RSS Bhavan,<br />
+          Heggeri Colony, Gokul Road,<br />
+          Hubballi, Karnataka — 580030
         </p>
       </>
     ),
@@ -41,8 +46,8 @@ const contactItems = [
     title: "Clinic Hours",
     content: (
       <>
-        <p className="text-sm font-normal text-apex-navy">Mon – Sat: 9:00 AM – 8:00 PM</p>
-        <p className="text-xs text-apex-muted mt-0.5">Sunday: By appointment only</p>
+        <p className="text-sm font-normal text-apex-navy">Mon – Sun: 10:00 AM – 2:00 PM</p>
+        <p className="text-xs text-apex-muted mt-0.5">Evening: 4:00 PM – 9:00 PM (Daily)</p>
       </>
     ),
     iconGradient: "bg-green-gradient",
@@ -53,11 +58,8 @@ const contactItems = [
     title: "Email Support",
     content: (
       <div className="flex flex-col gap-1.5">
-        <a href="mailto:zakiloharomfs@gmail.com" className="text-sm font-normal text-apex-cyan hover:text-apex-cobalt transition-colors break-all">
-          zakiloharomfs@gmail.com
-        </a>
-        <a href="mailto:dt.shafiroyal@gmail.com" className="text-sm font-normal text-apex-cyan hover:text-apex-cobalt transition-colors break-all">
-          dt.shafiroyal@gmail.com
+        <a href="mailto:sigmadental@gmail.com" className="text-sm font-normal text-apex-cyan hover:text-apex-cobalt transition-colors break-all">
+          sigmadental@gmail.com
         </a>
       </div>
     ),
@@ -109,13 +111,13 @@ export function AppointmentCTA() {
       `Service      : ${service || "Not specified"}`,
       message.trim() ? `Message      : ${message.trim()}` : "",
       "------------------------------",
-      "Clinic       : Apex Dental Clinic & Implant Center",
-      "Location     : Keshwapur, Hubli, Karnataka",
+      "Clinic       : Sigma Dental Care by Dr. Naumaan",
+      "Location     : Gokul Road, Hubli, Karnataka",
     ].filter(Boolean).join("\n");
 
     const encoded = encodeURIComponent(lines);
-    // Dr. Mohammed Shafi Lohar's WhatsApp number
-    window.open(`https://wa.me/919740195137?text=${encoded}`, "_blank", "noopener,noreferrer");
+    // Dr. Naumaan's WhatsApp number
+    window.open(`https://wa.me/917760282507?text=${encoded}`, "_blank", "noopener,noreferrer");
   };
 
   const fieldClass = "w-full px-4 py-3.5 bg-apex-pearl border border-apex-border rounded-xl text-sm text-apex-slate placeholder:text-apex-muted/70 focus:outline-none focus:ring-2 focus:ring-apex-cobalt/20 focus:border-apex-cobalt focus:bg-white transition-all duration-200";
@@ -124,7 +126,7 @@ export function AppointmentCTA() {
     <section
       id="appointment"
       className="py-20 lg:py-28 pb-28 md:pb-20 lg:pb-28 relative overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #EFF6FF 0%, #ffffff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #FAF7F0 0%, #ffffff 100%)" }}
     >
       <div className="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full bg-apex-cyan/6 blur-3xl pointer-events-none translate-x-1/3 translate-y-1/3" />
       <div className="absolute inset-0 dot-pattern opacity-20 pointer-events-none" />
@@ -140,8 +142,8 @@ export function AppointmentCTA() {
               <span className="text-gradient">starts here</span>
             </h2>
             <p className="text-base text-apex-muted leading-relaxed mt-4">
-              Schedule your consultation at Apex Dental Clinic &amp; Implant Center, Keshwapur,
-              Hubli. Our team will create a plan designed just for you.
+              Schedule your consultation at Sigma Dental Care, Gokul Road,
+              Hubli. Dr. Naumaan and his team will create a plan designed just for you.
             </p>
           </ScrollReveal>
         </div>
@@ -249,8 +251,7 @@ export function AppointmentCTA() {
                 <p className="text-[10px] font-normal uppercase tracking-[0.16em] text-apex-muted mb-4">Contact Numbers</p>
                 <div className="space-y-3">
                   {[
-                    { name: "Dr. Mohammed Shafi Lohar", phone: "97401 95137", tel: "9740195137", gradient: "bg-cobalt-gradient" },
-                    { name: "Dr. Mohammed Zaki Lohar",  phone: "72046 15486", tel: "7204615486", gradient: "bg-dark-gradient" },
+                    { name: "Dr. Naumaan Mujawar", phone: "77602 82507", tel: "07760282507", gradient: "bg-cobalt-gradient" },
                   ].map((d) => (
                     <div key={d.tel} className="flex items-center gap-3">
                       <div className={`w-10 h-10 rounded-xl ${d.gradient} flex items-center justify-center flex-shrink-0 shadow-button`}>

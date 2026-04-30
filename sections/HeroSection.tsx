@@ -37,7 +37,7 @@ function MobileHero() {
       </div>
 
       {/* Headline */}
-      <h1 className="m-anim mt-5 font-display font-medium text-[2.45rem] leading-[1.05] tracking-[-0.035em] text-center text-[#0F1F4B]">
+      <h1 className="m-anim mt-5 font-display font-medium text-[2.45rem] leading-[1.05] tracking-[-0.035em] text-center text-[#0D0D0D]">
         Precision dentistry,<br />
         for a{" "}
         <em className="not-italic text-apex-cobalt">brilliant smile</em>
@@ -50,7 +50,7 @@ function MobileHero() {
 
       {/* Image card */}
       <div className="m-anim mt-6 relative rounded-3xl overflow-hidden shadow-elevated">
-        <img src="/images/clinic/treatment-room.webp" alt="Apex Dental Clinic treatment room"
+        <img src="/images/clinic/6.webp" alt="Sigma Dental Care treatment room"
           className="w-full h-[52vw] max-h-[240px] object-cover object-center" loading="eager" fetchPriority="high" />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(10,22,40,0.72) 0%, transparent 50%)" }} />
 
@@ -60,14 +60,14 @@ function MobileHero() {
       {/* Doctor card */}
       <div className="m-anim mt-4 flex items-center gap-3.5 px-4 py-3.5 rounded-2xl bg-apex-pearl border border-apex-border shadow-xs">
         <div className="flex -space-x-2.5 flex-shrink-0">
-          {["/images/profile-specialist.webp", "/images/profile-doctor-2.webp"].map((src, i) => (
+          {["/images/doc.webp"].map((src, i) => (
             <img key={i} src={src} alt={`Doctor ${i + 1}`} className="w-10 h-10 rounded-full object-cover border-2 border-white" />
           ))}
         </div>
         <div className="min-w-0">
-          <p className="font-display font-medium text-[#0F1F4B] text-sm leading-tight truncate">Dr. Shafi Lohar &amp; Dr. Zaki Lohar</p>
-          <p className="text-[11px] text-apex-muted mt-0.5">Implantology &amp; Cosmetic Dentistry</p>
-          <p className="text-[10px] font-normal text-apex-cobalt mt-0.5 tracking-wide">APEX DENTAL CLINIC</p>
+          <p className="font-display font-medium text-[#0D0D0D] text-sm leading-tight truncate">Dr. Naumaan Mujawar</p>
+          <p className="text-[11px] text-apex-muted mt-0.5">BDS — Dental Surgeon</p>
+          <p className="text-[10px] font-normal text-apex-cobalt mt-0.5 tracking-wide">SIGMA DENTAL CARE</p>
         </div>
       </div>
 
@@ -80,7 +80,7 @@ function MobileHero() {
             <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
           </svg>
         </a>
-        <a id="hero-call-btn-mobile" href="tel:9740195137"
+        <a id="hero-call-btn-mobile" href="tel:07760282507"
           className="flex items-center justify-center gap-2 py-3.5 rounded-full border border-apex-border text-sm font-normal text-apex-slate hover:border-apex-cobalt hover:text-apex-cobalt transition-all duration-200 active:scale-95">
           <Phone className="w-4 h-4" />
           Call Now
@@ -91,7 +91,7 @@ function MobileHero() {
       <div className="m-anim mt-5 self-center flex items-center gap-1.5">
         <MapPin className="w-3 h-3 text-apex-cobalt flex-shrink-0" />
         <span className="text-[10px] font-normal tracking-wide text-apex-muted text-center">
-          Gadagkar Complex · Sulla Road · Keshwapur · Hubli
+          Siddhipriya Arcade · Gokul Road · Hubli
         </span>
       </div>
 
@@ -151,8 +151,8 @@ function DesktopHero() {
       {/* Mesh background */}
       <div className="absolute inset-0 pointer-events-none" style={{
         background:
-          "radial-gradient(ellipse 65% 55% at 75% 50%, #EFF6FF 0%, transparent 65%)," +
-          "radial-gradient(ellipse 50% 40% at 8%  85%, #F0FDF4 0%, transparent 55%)",
+          "radial-gradient(ellipse 65% 55% at 75% 50%, #FAF7F0 0%, transparent 65%)," +
+          "radial-gradient(ellipse 50% 40% at 8%  85%, #FEF9E7 0%, transparent 55%)",
       }} />
       <div className="absolute inset-0 dot-pattern opacity-20 pointer-events-none" />
 
@@ -176,7 +176,7 @@ function DesktopHero() {
 
             {/* Headline */}
             <h1
-              className="d-anim font-display font-medium leading-[1.03] tracking-[-0.035em] text-[#0F1F4B] mb-5"
+              className="d-anim font-display font-medium leading-[1.03] tracking-[-0.035em] text-[#0D0D0D] mb-5"
               style={{ fontSize: "clamp(2.3rem, 4vw, 3.7rem)" }}
             >
               Precision dentistry,<br />
@@ -205,18 +205,18 @@ function DesktopHero() {
             <div className="d-anim mb-8">
               <div className="inline-flex items-center gap-3.5 px-5 py-4 rounded-2xl bg-apex-pearl border border-apex-border shadow-xs hover:shadow-card transition-all duration-300 cursor-default">
                 <div className="flex -space-x-3 flex-shrink-0">
-                  {["/images/profile-specialist.webp", "/images/profile-doctor-2.webp"].map((src, i) => (
+                  {["/images/doc.webp"].map((src, i) => (
                     <img key={i} src={src} alt={`Doctor ${i + 1}`}
                       className="w-11 h-11 rounded-full object-cover border-2 border-white shadow-xs" />
                   ))}
                 </div>
                 <div>
-                  <p className="font-display font-medium text-[#0F1F4B] text-[15px] leading-tight">
-                    Dr. Shafi Lohar &amp; Dr. Zaki Lohar
+                  <p className="font-display font-medium text-[#0D0D0D] text-[15px] leading-tight">
+                    Dr. Naumaan Mujawar
                   </p>
-                  <p className="text-[12px] text-apex-muted mt-0.5">Implantology &amp; Cosmetic Dentistry</p>
+                  <p className="text-[12px] text-apex-muted mt-0.5">BDS — Dental Surgeon</p>
                   <p className="text-[10px] font-normal text-apex-cobalt mt-0.5 tracking-[0.14em] uppercase">
-                    Apex Dental Clinic
+                    Sigma Dental Care
                   </p>
                 </div>
               </div>
@@ -225,13 +225,13 @@ function DesktopHero() {
             {/* CTA buttons */}
             <div className="d-anim flex items-center gap-3 mb-7">
               <a id="hero-book-btn" href="#appointment"
-                className="group inline-flex items-center gap-2.5 px-7 py-3.5 bg-apex-cobalt text-white font-normal rounded-full text-sm shadow-button hover:bg-apex-cobalt-mid hover:shadow-[0_6px_28px_rgba(27,58,140,0.40)] hover:scale-[1.03] transition-all duration-200">
+                className="group inline-flex items-center gap-2.5 px-7 py-3.5 bg-apex-cobalt text-white font-normal rounded-full text-sm shadow-button hover:bg-apex-cobalt-mid hover:shadow-[0_6px_28px_rgba(160,120,40,0.42)] hover:scale-[1.03] transition-all duration-200">
                 Book Online
                 <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </a>
-              <a id="hero-call-btn" href="tel:9740195137"
+              <a id="hero-call-btn" href="tel:07760282507"
                 className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full border border-apex-border text-sm font-normal text-apex-slate hover:border-apex-cobalt hover:text-apex-cobalt hover:bg-apex-pearl transition-all duration-200">
                 <Phone className="w-4 h-4" />
                 Call Now
@@ -242,7 +242,7 @@ function DesktopHero() {
             <div className="d-anim flex items-center gap-2">
               <MapPin className="w-3.5 h-3.5 text-apex-cobalt flex-shrink-0" />
               <span className="text-[11px] font-normal text-apex-muted tracking-wide">
-                Gadagkar Complex · Sulla Road · Keshwapur · Hubli
+                Siddhipriya Arcade · Gokul Road · Hubli
               </span>
             </div>
           </div>
@@ -257,8 +257,8 @@ function DesktopHero() {
               style={{ opacity: 0, height: "clamp(300px, 38vw, 500px)" }}
             >
               <img
-                src="/images/clinic/treatment-room.webp"
-                alt="Apex Dental Clinic treatment room — Hubli"
+                src="/images/clinic/6.webp"
+                alt="Sigma Dental Care treatment room — Hubli"
                 className="w-full h-full object-cover object-center"
                 loading="eager"
                 fetchPriority="high"
@@ -285,7 +285,7 @@ function DesktopHero() {
       {/* Scroll cue */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 opacity-30"
         style={{ animation: "float 2.5s ease-in-out infinite" }}>
-        <ChevronDown className="w-5 h-5 text-[#0F1F4B]" />
+        <ChevronDown className="w-5 h-5 text-[#0D0D0D]" />
       </div>
     </section>
   );

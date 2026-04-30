@@ -12,28 +12,28 @@ import {
 
 const faqs = [
   {
-    question: "Does Apex Dental Clinic provide emergency dental services?",
-    answer: "Yes, Apex Dental Clinic & Implant Center is known for providing timely, intensive care to patients. Please contact us directly to learn about our emergency services and how we can assist you in urgent situations.",
+    question: "Where is Sigma Dental Care located in Hubli?",
+    answer: "Sigma Dental Care by Dr. Naumaan is located at Siddhipriya Arcade, Ground Floor, Opp. RSS Bhavan, Heggeri Colony, Gokul Road, Hubballi, Karnataka 580030. It is easily accessible from Tolankere and nearby areas.",
   },
   {
-    question: "How can I book an appointment at Apex Dental Clinic?",
-    answer: "You can book an appointment by calling Dr. Mohammed Shafi Lohar at 97401 95137 or Dr. Mohammed Zaki Lohar at 72046 15486. You may also use the contact form on this website. Walk-ins are also welcome at Gadagkar Complex, Sulla Road, Keshwapur, Hubli.",
+    question: "How can I book an appointment at Sigma Dental Care?",
+    answer: "You can book an appointment by calling Dr. Naumaan at 07760282507 or by using the contact form on this website. Walk-ins are also welcome at Siddhipriya Arcade, Gokul Road, Hubballi.",
   },
   {
-    question: "Is Apex Dental Clinic a speciality dental centre?",
-    answer: "Yes. Apex Dental Clinic & Implant Center is accredited for specialty treatments including Laser Dentistry, Dental Implantology, Oral & Maxillo-Facial Surgery, Cleft Treatment, and Orthodontics — making it a comprehensive speciality dental facility.",
+    question: "What are the clinic hours at Sigma Dental Care?",
+    answer: "The clinic is open 7 days a week from 10:00 AM to 2:00 PM and again from 4:00 PM to 9:00 PM. This includes Sundays, making it convenient for patients with busy schedules.",
   },
   {
-    question: "What is Laser Dentistry and how does it benefit me?",
-    answer: "Laser Dentistry uses advanced light-energy technology to perform dental procedures with minimal invasion. Benefits include reduced pain, faster healing, less bleeding, and greater precision — making treatments more comfortable and effective.",
+    question: "Do I need an appointment before visiting?",
+    answer: "Yes, it is recommended to book an appointment before visiting Sigma Dental Care to avoid waiting. You can call 07760282507 to schedule your visit.",
   },
   {
-    question: "What types of dental implants are available?",
-    answer: "Dr. Mohammed Zaki Lohar specialises in both Conventional and Basal Implantology. We offer single-tooth implants, multiple implants, and full-arch restoration. Each case is individually planned for the best functional and aesthetic outcome.",
+    question: "What dental services does Sigma Dental Care offer?",
+    answer: "Sigma Dental Care offers a comprehensive range of services including Root Canal Treatment (RCT), dental implants, orthodontics (braces), teeth whitening, veneers & crowns, dentures & bridges, oral surgery, paediatric dentistry, scaling & polishing, X-ray, and more.",
   },
   {
     question: "How often should I visit the dentist for a check-up?",
-    answer: "We recommend a professional dental check-up and cleaning every 6 months for optimal oral health. Patients with specific conditions like gum disease or undergoing orthodontic treatment may need more frequent visits.",
+    answer: "We recommend a professional dental check-up and cleaning every 6 months for optimal oral health. Patients undergoing orthodontic treatment or with specific gum conditions may need more frequent visits.",
   },
 ];
 
@@ -53,8 +53,8 @@ export function FAQSection() {
               <span className="text-gradient">answered</span>
             </h2>
             <p className="text-base text-apex-muted leading-relaxed mb-8 max-w-[320px]">
-              Common questions about our services, booking, and speciality treatments at
-              Apex Dental Clinic, Hubli.
+              Common questions about our services, booking, and treatments at
+              Sigma Dental Care, Gokul Road, Hubli.
             </p>
             <a
               href="#appointment"
